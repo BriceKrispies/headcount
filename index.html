@@ -62,7 +62,7 @@ small { font-size: 1rem; max-width: 60rem; } small a { color: inherit; }
 </main>
 <script type="module">
 const $ = id => document.getElementById(id);
-const DATA = "data-2418ecbe2bde-0.gz data-2418ecbe2bde-1.gz data-2418ecbe2bde-2.gz".split(" "), BYTES = +"82122361";
+const DATA = "data-2baef4d7eef5-0.gz data-2baef4d7eef5-1.gz data-2baef4d7eef5-2.gz".split(" "), BYTES = +"82122311";
 
 function fail(text) {
   document.exitPointerLock?.();
@@ -115,8 +115,8 @@ $("begin").addEventListener("click", async () => {
   $("begin").disabled = true;
   $("wait").hidden = false;
   try {
-    const [module, pack] = await Promise.all([import("./game-d334d305f14e.js"), fetchPack()]);
-    await module.default({ module_or_path: "./game-d334d305f14e_bg.wasm" });
+    const [module, pack] = await Promise.all([import("./game-8eb420bef1f0.js"), fetchPack()]);
+    await module.default({ module_or_path: "./game-8eb420bef1f0_bg.wasm" });
     $("step").textContent = "Lighting the ship. The page will not answer for a moment.";
     $("bar").removeAttribute("value");
     await new Promise(r => setTimeout(r, 100));

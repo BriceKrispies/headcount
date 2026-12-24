@@ -124,7 +124,9 @@ impl Sim {
         let went = Vec3::new(moved.x, 0.0, moved.z).length();
         let q = &mut self.s.player;
         (q.pos, q.grounded, q.stand, q.lean) = (pos, grounded, stand, lean);
-        q.vel = Vec3::new(moved.x.clamp(-8.0, 8.0), if grounded { 0.0 } else { fall }, moved.z.clamp(-8.0, 8.0));
+        // Something in the way takes the speed over a few steps, not in one: a single short step is not a wall.
+        let kept = flat.lerp(Vec3::new(moved.x, 0.0, moved.z), 0.35).clamp_length_max(8.0);
+        q.vel = Vec3::new(kept.x, if grounded { 0.0 } else { fall }, kept.z);
         let aim = if i.aim && q.weapon.is_some() && !running { 1.0 } else { 0.0 };
         q.aim += (aim - q.aim) * 0.2;
         let before = q.stride;

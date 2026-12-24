@@ -373,10 +373,11 @@ fn workshop(s: &mut Sim) {
     if s.mech("junction") >= 1.0 && !s.pinned("junction_pin") {
         let t = s.count("junction_t") + crate::DT;
         s.count_to("junction_t", t);
-        if t > 2.4 {
+        if t > 4.0 {
             s.drive("junction", 0.0, 1.6);
             s.sound("lever_return", s.point_pos("junction_lever").unwrap_or_default());
             s.set("junction_sprang");
+            s.emit(Event::Cue("sprung".into()));
         }
     }
     if s.is("junction_sprang") && !s.is("trolley_clear") {
@@ -509,6 +510,7 @@ fn arrivals(s: &mut Sim) {
         if t > 3.2 {
             s.drive("switch", 0.0, 1.8);
             s.sound("lever_return", s.point_pos("switch_lever").unwrap_or_default());
+            s.emit(Event::Cue("sprung".into()));
         }
     }
     if s.is("porter_balked") && !s.is("lure_set") {

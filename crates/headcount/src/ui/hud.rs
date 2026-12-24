@@ -48,6 +48,17 @@ fn cue_text(cue: &str, sim: &Sim, binds: &Binds) -> Option<(String, f32)> {
         "overheated" => short("Cutter too hot. Let it cool."),
         "no_bolts" => short("No bolts left."),
         "no_flares" => short("No flares left."),
+        "sprung" => {
+            let kit = &sim.s.kit;
+            let how = if !kit.has(Kind::BoltDriver) {
+                "Something would have to hold it down."
+            } else if !kit.is_fitted(Kind::LockingHead) {
+                "A bolt in the joint under it would hold it, with a locking head fitted to the driver."
+            } else {
+                "Throw it again, then fire a bolt into the joint under it before it goes back."
+            };
+            Some((format!("The lever is on a spring. {how}"), 7.0))
+        }
         "pinned" => short("A bolt holds it. Pull the bolt to free it."),
         "unsaved" => Some(("The autosave could not be written. Try saving from the pause menu.".into(), 8.0)),
         "supplied" => short("Restocked."),

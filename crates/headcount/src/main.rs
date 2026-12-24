@@ -6,6 +6,7 @@ mod bake;
 mod dev;
 #[cfg(not(target_arch = "wasm32"))]
 mod drive;
+mod pace;
 mod shell;
 mod show;
 mod sounds;

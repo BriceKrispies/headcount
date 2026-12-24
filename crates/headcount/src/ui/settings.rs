@@ -78,6 +78,8 @@ pub struct Settings {
     /// Width and height; zero for the desktop's own.
     pub resolution: [u32; 2],
     pub vsync: bool,
+    /// Draw fewer pixels where the graphics card cannot keep up.
+    pub adapt: bool,
     pub brightness: f32,
     pub binds: Binds,
 }
@@ -108,6 +110,7 @@ impl Default for Settings {
             window: if cfg!(target_arch = "wasm32") { WindowMode::Windowed } else { WindowMode::Borderless },
             resolution: [0, 0],
             vsync: true,
+            adapt: true,
             brightness: 1.0,
             binds: Binds::default(),
         }

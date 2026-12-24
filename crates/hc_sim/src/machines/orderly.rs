@@ -230,7 +230,7 @@ impl Sim {
                 }
             }
             Mode::Turn => {
-                if o.t > 48 {
+                if o.t > 36 {
                     go(&mut o, Mode::Go);
                 }
             }

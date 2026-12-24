@@ -1,5 +1,6 @@
 //! Infirmary: service lift, decontamination lock, broken tube, ward, oxygen plant, surgical rotunda.
 
+use crate::Event;
 use crate::sim::Sim;
 use glam::Vec3;
 
@@ -359,10 +360,11 @@ fn second_half(s: &mut Sim) {
     if s.mech("winch") >= 1.0 && !s.pinned("winch_pin") {
         let t = s.count("winch_t") + crate::DT;
         s.count_to("winch_t", t);
-        if t > 2.5 {
+        if t > 4.0 {
             s.drive("winch", 0.0, 1.8);
             s.sound("lever_return", lever);
             s.set("c3_winch_sprang");
+            s.emit(Event::Cue("sprung".into()));
         }
     }
     if s.is("c3_winch_sprang") && s.mech("trolley_b") < 0.9 {

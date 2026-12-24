@@ -108,6 +108,7 @@ struct App {
     saving: Option<JoinHandle<()>>,
     /// Set where a save was written in vain; the player is told once for each.
     unsaved: Arc<std::sync::atomic::AtomicBool>,
+    pace: crate::pace::Pace,
     /// The kit key is to be pressed for the player on the next tick.
     press_kit: bool,
     quit: bool,
@@ -166,6 +167,7 @@ impl App {
             time: 0.0,
             saving: None,
             unsaved: Default::default(),
+            pace: Default::default(),
             press_kit: false,
             quit: false,
             failed: None,
@@ -520,6 +522,22 @@ impl App {
         let now = Instant::now();
         let dt = (now - self.last).as_secs_f32().min(0.1);
         self.last = now;
+        let shown = self.menus.is_open() && self.game.is_some();
+        // The numbers on the pause screen are those of the game, not of the pause.
+        let dt = if shown { dt } else { self.pace.even(dt) };
+        if let Some(o) = &mut self.open {
+            let size = (o.config.width, o.config.height);
+            if !shown && self.focused {
+                self.pace.judge(size);
+            }
+            let k = if self.settings.adapt { self.pace.scale } else { 1.0 };
+            o.view.renderer.quality.scale = self.settings.quality.scale * k;
+        }
+        if shown && self.menus.whereabouts.is_empty() {
+            self.menus.whereabouts = self.whereabouts();
+        } else if !shown {
+            self.menus.whereabouts.clear();
+        }
         self.time += dt;
         self.hands()?;
         let playing = self.game.is_some() && !self.menus.is_open();
@@ -769,6 +787,43 @@ impl App {
         // Slower while aiming, in step with the narrower view.
         let aim = self.game.as_ref().map_or(0.0, |g| g.sim.s.player.aim);
         self.turn += Vec2::from(Held::mouse_turn(x, y, &self.settings)) * (1.0 - 0.3 * aim);
+    }
+
+    /// What to read out when something is wrong: the version, the place, what happened last, and how it runs.
+    fn whereabouts(&self) -> Vec<String> {
+        let (Some(g), Some(o)) = (&self.game, &self.open) else { return vec![] };
+        let (sim, p) = (&g.sim, &g.sim.s.player);
+        let room = sim.level.room_at(p.pos + Vec3::Y).map_or("outside", |r| r.id.as_str());
+        let secs = sim.s.tick / 60;
+        let mut last: Vec<_> = sim.s.flags.iter().map(|(name, at)| (*at, name.as_str())).collect();
+        last.sort();
+        let last: Vec<_> = last.iter().rev().take(4).map(|f| f.1).collect();
+        let weapon = p.weapon.map_or("none".into(), |w| format!("{w:?}"));
+        let (fps, worst) = self.pace.told();
+        let (w, h) = (o.config.width, o.config.height);
+        let k = o.view.renderer.quality.scale;
+        let i = o.view.renderer.gpu.adapter.get_info();
+        let card = i.name;
+        vec![
+            format!(
+                "HEADCOUNT {}  {}",
+                env!("CARGO_PKG_VERSION"),
+                if cfg!(target_arch = "wasm32") { "web" } else { "desktop" }
+            ),
+            format!(
+                "{} / {room}   {:.1} {:.1} {:.1}   facing {:.0} {:.0}",
+                sim.s.level,
+                p.pos.x,
+                p.pos.y,
+                p.pos.z,
+                p.yaw.to_degrees().rem_euclid(360.0),
+                p.pitch.to_degrees()
+            ),
+            format!("{}:{:02} in   checkpoint {}   in hand {weapon}", secs / 60, secs % 60, g.checkpoint),
+            format!("last {}", last.join(", ")),
+            format!("{fps:.0} fps   longest frame {worst:.0} ms   {w}x{h} drawn at {:.0}%", k * 100.0),
+            if card.is_empty() { "graphics card not named by the browser".into() } else { card },
+        ]
     }
 
     /// One line on what is going on.

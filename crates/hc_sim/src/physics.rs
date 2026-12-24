@@ -205,9 +205,27 @@ impl Physics {
             ..Default::default()
         };
         let shape = Capsule::new_y(height * 0.5 - radius, radius);
-        let pos = Pose::from_translation(foot + Vec3::Y * height * 0.5);
-        let m = c.move_shape(crate::DT, &self.query(QueryFilter::default()), &shape, &pos, by, |_| {});
-        (foot + m.translation, m.grounded)
+        let go = |lift: f32| {
+            let pos = Pose::from_translation(foot + Vec3::Y * (height * 0.5 + lift));
+            let by = by - Vec3::Y * lift;
+            let m = c.move_shape(crate::DT, &self.query(QueryFilter::default()), &shape, &pos, by, |_| {});
+            (foot + Vec3::Y * lift + m.translation, m.grounded)
+        };
+        // The floor under the feet can catch the shape for one step where nothing stands in the way. Whoever got
+        // clearly less far than they walked tries again from just above it, and keeps whichever went further.
+        let gone = |at: Vec3| Vec3::new(at.x - foot.x, 0.0, at.z - foot.z).dot(Vec3::new(by.x, 0.0, by.z));
+        let full = by.x * by.x + by.z * by.z;
+        let mut best = go(0.0);
+        for lift in [0.02, 0.06] {
+            if gone(best.0) >= full * 0.98 {
+                break;
+            }
+            let next = go(lift);
+            if gone(next.0) > gone(best.0) + full * 0.01 {
+                best = next;
+            }
+        }
+        best
     }
 
     pub fn ground(&self, foot: Vec3) -> String {

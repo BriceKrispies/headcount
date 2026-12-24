@@ -92,6 +92,7 @@ enum Opt {
     Window,
     Resolution,
     Vsync,
+    Adapt,
     Brightness,
     Preset,
     Scale,
@@ -120,7 +121,7 @@ impl Sheet {
         use Opt::*;
         match self {
             Sheet::Game => &[Fov, Sensitivity, InvertY, ToggleCrouch, ToggleSprint],
-            Sheet::Display => &[Window, Resolution, Vsync, Brightness],
+            Sheet::Display => &[Window, Resolution, Vsync, Adapt, Brightness],
             Sheet::Graphics => &[Preset, Scale, Reflections, Occlusion, Haze, Contact, Shadows],
             Sheet::Audio => &[Master, Machines, Voices, Ambience, Interface],
             Sheet::Access => &[TextSize, SubtitleSize, SubtitlePlate, Contrast, Motion, Shake, Bob, Flashing],
@@ -168,6 +169,7 @@ fn flag(s: &mut Settings, o: Opt) -> Option<&mut bool> {
         ToggleCrouch => &mut s.toggle_crouch,
         ToggleSprint => &mut s.toggle_sprint,
         Vsync => &mut s.vsync,
+        Adapt => &mut s.adapt,
         Reflections => &mut s.quality.reflections,
         Occlusion => &mut s.quality.occlusion,
         Haze => &mut s.quality.haze,
@@ -234,6 +236,7 @@ fn describe(s: &Settings, o: Opt) -> (&'static str, String, Option<f32>) {
         Window => "Window",
         Resolution => "Resolution",
         Vsync => "Wait for vertical sync",
+        Adapt => "Adapt resolution to keep up",
         Brightness => "Brightness",
         Preset => "Quality",
         Scale => "Resolution scale",
@@ -494,6 +497,8 @@ pub struct Menus {
     /// The action that traded keys in the last rebinding, and words about it.
     clash: Option<(Act, String)>,
     note: String,
+    /// Where the player is and how the game runs, for whoever reports a fault.
+    pub whereabouts: Vec<String>,
     credits: Vec<(bool, String)>,
     /// Pixels at 1080 that the credits have rolled.
     roll: f32,
@@ -517,6 +522,7 @@ impl Menus {
             capture: None,
             clash: None,
             note: String::new(),
+            whereabouts: vec![],
             credits: credits(assets),
             roll: 0.0,
             from_end: false,
@@ -966,6 +972,12 @@ impl Menus {
                 let at = Vec2::new(120.0 * s, 260.0 * s);
                 ui.text(fonts, FontId::SignBold, 72.0 * s, 10.0 * s, at, Align::Left, CREAM, "PAUSED");
                 ui.rect(Vec2::new(at.x, 286.0 * s), Vec2::new(at.x + 96.0 * s, 291.0 * s), AMBER);
+                let px = 19.0 * s;
+                for (k, line) in self.whereabouts.iter().enumerate() {
+                    let up = (self.whereabouts.len() - k) as f32;
+                    let at = Vec2::new(w - 60.0 * s, h - 40.0 * s - (up - 1.0) * 27.0 * s);
+                    ui.text(fonts, FontId::Mono, px, 0.0, at, Align::Right, alpha(CREAM, 0.72), line);
+                }
             }
             Screen::Death(by) => {
                 dim(ui, 0.84);

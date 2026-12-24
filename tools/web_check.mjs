@@ -1,7 +1,7 @@
 // Opens a built site in Chrome, plays the given steps and photographs them.
 //   node tools/web_check.mjs <url> <new folder> [step ...]
 // Steps: wait:SECONDS  key:CODE[:SECONDS]  click:X:Y  move:DX:DY  shot:NAME  fps:SECONDS  js:EXPRESSION
-// CHROME names the browser when it is not in its usual place. Exits with 1 if the page logged an error.
+// VIEW=1920x1080 sets the size of the page. // CHROME names the browser when it is not in its usual place. Exits with 1 if the page logged an error.
 import { spawn } from "node:child_process";
 import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -9,11 +9,12 @@ import { join } from "node:path";
 
 const [url, folder, ...steps] = process.argv.slice(2);
 mkdirSync(folder, { recursive: true });
+const [W, H] = (process.env.VIEW || "1600x900").split("x").map(Number);
 const usual = { win32: "C:/Program Files/Google/Chrome/Application/chrome.exe", darwin: "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" };
 const port = 9400 + Math.floor(Math.random() * 400);
 const chrome = spawn(process.env.CHROME || usual[process.platform] || "google-chrome", [
   "--headless=new", `--remote-debugging-port=${port}`, `--user-data-dir=${mkdtempSync(join(tmpdir(), "hc-web-"))}`,
-  "--no-first-run", "--window-size=1600,900", "--mute-audio", "--autoplay-policy=user-gesture-required",
+  "--no-first-run", `--window-size=${W},${H}`, "--mute-audio", "--autoplay-policy=user-gesture-required",
   ...(process.platform === "linux" ? ["--enable-unsafe-webgpu", "--enable-features=Vulkan"] : []), "about:blank"], { stdio: "ignore" });
 const sleep = s => new Promise(r => setTimeout(r, s * 1000));
 let page;
@@ -36,7 +37,7 @@ socket.onmessage = m => {
 const send = (method, params = {}) => new Promise(r => { waiting.set(++id, r); socket.send(JSON.stringify({ id, method, params })); });
 const js = async e => { const r = await send("Runtime.evaluate", { expression: e, awaitPromise: true, returnByValue: true, userGesture: true }); return r.result?.result?.value ?? r.result?.exceptionDetails?.text; };
 await send("Runtime.enable"); await send("Log.enable"); await send("Page.enable");
-await send("Emulation.setDeviceMetricsOverride", { width: 1600, height: 900, deviceScaleFactor: 1, mobile: false });
+await send("Emulation.setDeviceMetricsOverride", { width: W, height: H, deviceScaleFactor: 1, mobile: false });
 await send("Page.navigate", { url }); await sleep(1);
 let at = [800, 450];
 const mouse = (type, extra = {}) => send("Input.dispatchMouseEvent", { type, x: at[0], y: at[1], ...extra });

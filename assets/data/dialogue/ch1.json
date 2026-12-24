@@ -4,7 +4,7 @@
   "jo_locked": {"who": "Jo", "text": "Locked off.", "shelf": 8},
   "jo_locked_plain": {"who": "Jo", "text": "The key's in somebody's luggage.", "shelf": 8},
   "jo_reads": {"who": "Jo", "text": "It never looked at the case. Only the tag.", "shelf": 12},
-  "jo_spring": {"who": "Jo", "text": "Need a third hand."},
+  "jo_spring": {"who": "Jo", "text": "It springs back. Needs something through it."},
   "host_gate_closed": {"who": "The Host", "from": "pa", "text": "Good evening, Jo. Gate 12 has finished boarding. Everyone is with us.", "keep": true},
   "host_not_by_me": {"who": "The Host", "from": "pa", "text": "That door was not opened by me."},
   "mara_six_weeks": {"who": "Mara", "from": "mara", "text": "Six weeks since we buried him. C deck, when the air stopped. They still call his name.", "pause": 0.8, "keep": true},

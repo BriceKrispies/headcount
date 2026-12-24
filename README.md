@@ -45,7 +45,7 @@ flashing, and crouch and sprint that stay on.
 
 ## What to expect
 
-- Five chapters, three bosses and an ending. The built-in player, which knows every answer, needs about 21 minutes. How
+- Five chapters, three bosses and an ending. The built-in player, which knows every answer, needs about 19 minutes. How
   long a person takes has not been measured.
 - Characters speak in subtitles over radio noise. There are no recorded voices.
 - On the desktop: Windows 10 or 11 with Vulkan or DirectX 12. Other systems have not been tried.

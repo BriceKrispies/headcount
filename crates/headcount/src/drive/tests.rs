@@ -487,3 +487,54 @@ fn the_manifest_waits_for_the_tag() {
     d.wait(0.5).unwrap();
     assert!(d.sim.is("signed_manifest"), "the paper still refuses her with her tag in hand");
 }
+
+/// Walking on in one direction over open floor never catches: a step that falls below two fifths of the last one's length, with
+/// at least another metre walked straight on right after it, had nothing in its way.
+#[test]
+fn walking_does_not_catch_on_open_floor() {
+    let mut caught = vec![];
+    let mut steps = 0;
+    for level in ["ch1", "ch2", "ch3", "ch4", "ch5"] {
+        let d = quiet(level);
+        for room in &d.sim.level.rooms {
+            let (a, b) = (room.min, room.max);
+            let mid = Vec3::new((a.x + b.x) * 0.5, a.y + 0.05, (a.z + b.z) * 0.5);
+            for way in 0..8 {
+                let mut sim = quiet(level).sim;
+                sim.s.player.pos = mid;
+                sim.s.player.yaw = way as f32 * std::f32::consts::FRAC_PI_4 + 0.1;
+                let fwd = Vec3::new(-sim.s.player.yaw.sin(), 0.0, -sim.s.player.yaw.cos());
+                let (mut went, mut free) = (vec![], vec![]);
+                for k in 0..150 {
+                    let was = sim.s.player.pos;
+                    // Nothing that a body could touch: from ankle to shoulder, ahead and to both sides of ahead.
+                    free.push([0.06, 0.3, 0.6, 1.0, 1.4].iter().all(|h| {
+                        [-1.3f32, -0.9, -0.5, 0.0, 0.5, 0.9, 1.3].iter().all(|a| {
+                            let dir = glam::Quat::from_rotation_y(*a) * fwd;
+                            sim.phys.ray(was + Vec3::Y * *h, dir, 0.5).is_none()
+                        })
+                    }));
+                    sim.step(&Input { walk: [0.0, 1.0], sprint: way % 2 == 0 && k > 10, ..Default::default() });
+                    went.push((sim.s.player.pos - was).dot(fwd));
+                }
+                steps += went.len();
+                for k in 20..went.len() - 40 {
+                    if free[k]
+                        && went[k] < went[k - 1] * 0.4
+                        && went[k - 1] > 0.03
+                        && went[k..k + 40].iter().sum::<f32>() > 1.0
+                    {
+                        caught.push(format!(
+                            "{level} {} way {way} step {k}: {:.3} after {:.3}",
+                            room.id,
+                            went[k],
+                            went[k - 1]
+                        ));
+                    }
+                }
+            }
+        }
+    }
+    assert!(steps > 10_000);
+    assert!(caught.is_empty(), "{} of {steps} steps caught:\n{}", caught.len(), caught.join("\n"));
+}

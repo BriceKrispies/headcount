@@ -49,6 +49,7 @@ fn cue_text(cue: &str, sim: &Sim, binds: &Binds) -> Option<(String, f32)> {
         "no_bolts" => short("No bolts left."),
         "no_flares" => short("No flares left."),
         "pinned" => short("A bolt holds it. Pull the bolt to free it."),
+        "unsaved" => Some(("The autosave could not be written. Try saving from the pause menu.".into(), 8.0)),
         "supplied" => short("Restocked."),
         "supply_empty" => short("Nothing more here for now."),
         "healed" => short("Wounds dressed."),

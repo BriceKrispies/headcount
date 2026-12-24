@@ -317,7 +317,7 @@ L.lamp((69.6, F + 6.6, -89.4), WARM, 16, 5, aim=(71.97, F + 5.0, -90.6), cone=[2
 L.lamp((44, F + 4, -82), MINT, 9, 12, radius=.2)
 L.lamp((62, F + 2.9, -79), AMBER, 10, 6, radius=.07)
 L.lamp((55, F + 3, -82), RED, 40, 18, radius=.1, group="c3_vent")
-L.lamp((56, F + 4.6, -89), RED, 24, 9, radius=.1, group="c3_sedate")
+L.lamp((56, F + 6.4, -92.4), RED, 30, 9, radius=.1, group="c3_sedate")
 L.lamp((71.4, F + 2.8, -87), WARM, 16, 9, radius=.08, group="c3_exit")
 L.prop("props/wall_lamp", (71.95, F + 2.8, -87), -90)
 L.emit("fog", (50, F + .4, -90), rate=.8, size=4)

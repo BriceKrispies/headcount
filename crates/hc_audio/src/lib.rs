@@ -388,7 +388,7 @@ impl Audio {
     /// Start decoding a long loop before it is needed.
     pub fn preload(&mut self, name: &str) {
         if let Some(i) = self.device.as_ref().and_then(|_| self.bank.find(name)) {
-            self.bank.want(i);
+            self.bank.soon(i);
         }
     }
 

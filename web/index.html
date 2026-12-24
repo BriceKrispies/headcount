@@ -58,7 +58,7 @@ small { font-size: 1rem; max-width: 60rem; } small a { color: inherit; }
   </dl>
   <small>Horror, peril, medical equipment, dead bodies, loss of a child, and flashing light, which Settings can reduce.
   Needs a computer with a graphics card and a browser with WebGPU. The download is about SIZE MB. Games are saved in this browser.
-  <a href="https://github.com/BriceKrispies/headcount">Source and pictures</a>. <a href="credits.txt">Credits</a>, <a href="libraries.txt">libraries</a>.</small>
+  <a href="https://github.com/BriceKrispies/headcount">Source and pictures</a>. <a href="credits.txt">Credits</a>, <a href="libraries.txt">libraries</a>, <a href="LICENSE.txt">MIT licence</a>.</small>
 </main>
 <script type="module">
 const $ = id => document.getElementById(id);
@@ -90,12 +90,13 @@ globalThis.headcountReady = () => {
 // Counts what arrives, joins the parts and unpacks them.
 async function fetchPack() {
   let got = 0;
+  const lost = () => { throw new Error("The download broke off. Check the connection and press Play again."); };
   const parts = DATA.map(async name => {
-    const r = await fetch(name);
+    const r = await fetch(name).catch(lost);
     if (!r.ok) throw new Error(`The game's data could not be fetched (${r.status}). Try again.`);
     const chunks = [];
     for (const reader = r.body.getReader(); ;) {
-      const { done, value } = await reader.read();
+      const { done, value } = await reader.read().catch(lost);
       if (done) return new Blob(chunks);
       chunks.push(value);
       got += value.length;
@@ -104,6 +105,7 @@ async function fetchPack() {
     }
   });
   const all = new Blob(await Promise.all(parts));
+  if (all.size !== BYTES) lost();
   return new Uint8Array(await new Response(all.stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer());
 }
 

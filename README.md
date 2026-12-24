@@ -38,7 +38,7 @@ cradle. Shooting alone is the poor way to deal with any of them: pin a wheel, mo
 | Tab, M | field kit, deck plan | H | ask for a hint |
 | V | inspect | Esc | pause, settings |
 
-All keys can be changed. Settings has text and subtitle size, high contrast, reduced motion, camera shake, head bob,
+All keys can be changed, except the few inside the open field kit. Settings has text and subtitle size, high contrast, reduced motion, camera shake, head bob,
 flashing, and crouch and sprint that stay on.
 
 **Contents:** horror, peril, medical equipment, dead bodies, loss of a child, flashing light (can be reduced).
@@ -81,6 +81,11 @@ tools/pictures.py` takes the pictures above again.
 | `crates/hc_audio`, `hc_asset`, `hc_files` | sound, models, reading files from disk or from the browser's download |
 | `crates/headcount` | window, menus, field kit, animation of the machines, the built-in player |
 | `assets_src` | Python that builds every level and, in Blender, every model |
+
+## Licence
+
+The code, and the models, levels, story and sounds made for this game, are under the [MIT licence](LICENSE). Material by
+others keeps its own licence, CC0 or the SIL Open Font License; [ASSETS.md](ASSETS.md) names each piece.
 
 ## Credits
 

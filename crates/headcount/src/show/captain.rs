@@ -301,6 +301,24 @@ pub fn draw(stage: &mut Stage, sim: &Sim, scene: &mut Scene) {
         shadow: 0,
         fog: 0.2,
     });
+    // Deck floods from below pick out the gold bands of both arms, and the planet's cold light their outer edges.
+    let floods = [
+        (Vec3::new(1.6, 0.9, 11.5), Vec3::new(3.9, 4.8, 6.4), Vec3::new(1.0, 0.66, 0.34) * 85.0),
+        (Vec3::new(-1.4, 0.9, 11.5), Vec3::new(-3.6, 4.6, 6.4), Vec3::new(1.0, 0.66, 0.34) * 60.0),
+        (Vec3::new(10.0, 6.0, 7.5), Vec3::new(3.8, 4.4, 6.6), Vec3::new(0.5, 0.72, 1.0) * 150.0),
+    ];
+    for (from, to, color) in floods {
+        let (from, to) = (base.transform_point3(from), base.transform_point3(to));
+        scene.lights.push(Light {
+            pos: from,
+            color: color * if dead { 0.4 } else { 1.0 },
+            range: 13.0,
+            radius: 0.12,
+            spot: Some(((to - from).normalize(), 0.93, 0.8)),
+            shadow: 0,
+            fog: 0.1,
+        });
+    }
     if let Some((at, strength)) = grinding {
         grind(scene, Vec3::new(AT.x - at.x, at.y, AT.z - at.z), t, strength);
     }

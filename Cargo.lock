@@ -1007,7 +1007,7 @@ dependencies = [
 
 [[package]]
 name = "hc_asset"
-version = "0.1.0"
+version = "1.0.1"
 dependencies = [
  "anyhow",
  "bincode",
@@ -1023,7 +1023,7 @@ dependencies = [
 
 [[package]]
 name = "hc_audio"
-version = "0.1.0"
+version = "1.0.1"
 dependencies = [
  "anyhow",
  "glam 0.33.12",
@@ -1036,14 +1036,14 @@ dependencies = [
 
 [[package]]
 name = "hc_files"
-version = "0.1.0"
+version = "1.0.1"
 dependencies = [
  "anyhow",
 ]
 
 [[package]]
 name = "hc_render"
-version = "0.1.0"
+version = "1.0.1"
 dependencies = [
  "anyhow",
  "bytemuck",
@@ -1063,7 +1063,7 @@ dependencies = [
 
 [[package]]
 name = "hc_sim"
-version = "0.1.0"
+version = "1.0.1"
 dependencies = [
  "anyhow",
  "glam 0.33.12",
@@ -1075,7 +1075,7 @@ dependencies = [
 
 [[package]]
 name = "headcount"
-version = "0.1.0"
+version = "1.0.1"
 dependencies = [
  "anyhow",
  "console_error_panic_hook",

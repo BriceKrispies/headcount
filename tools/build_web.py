@@ -65,6 +65,7 @@ def main():
     for f in ("sign_bold", "ui"):
         shutil.copy(f"assets/fonts/{f}.ttf", out)
     shutil.copy("ASSETS.md", out / "credits.txt")
+    shutil.copy("LICENSE", out / "LICENSE.txt")
     (out / "libraries.txt").write_text(libraries("wasm32-unknown-unknown", "the game's program")[0], "utf8", newline="\n")
     for f in sorted(Path("assets/licenses").iterdir()):
         shutil.copy(f, out)

@@ -422,7 +422,14 @@ impl Sim {
         if d.locked {
             self.sound("door_locked", def.at);
             self.used.insert(format!("tried:{id}"));
-            self.emit(Event::Cue(format!("locked:{}", if def.why.is_empty() { "Locked." } else { &def.why })));
+            let why = if self.is(&format!("{}_waits", def.id)) {
+                "Held shut while the rail is running."
+            } else if def.why.is_empty() {
+                "Locked."
+            } else {
+                &def.why
+            };
+            self.emit(Event::Cue(format!("locked:{why}")));
             if !def.refuse.is_empty() {
                 self.host(&def.refuse, 20.0);
             }

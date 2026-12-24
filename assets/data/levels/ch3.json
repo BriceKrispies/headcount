@@ -263,7 +263,7 @@
   {"at": [44.0, 28.0, -82.0], "color": [0.72, 0.95, 0.88], "power": 9, "range": 12, "radius": 0.2},
   {"at": [62.0, 26.9, -79.0], "color": [1, 0.56, 0.14], "power": 10, "range": 6, "radius": 0.07},
   {"at": [55.0, 27.0, -82.0], "color": [1, 0.18, 0.08], "power": 40, "range": 18, "radius": 0.1, "group": "c3_vent"},
-  {"at": [56.0, 28.6, -89.0], "color": [1, 0.18, 0.08], "power": 24, "range": 9, "radius": 0.1, "group": "c3_sedate"},
+  {"at": [56.0, 30.4, -92.4], "color": [1, 0.18, 0.08], "power": 30, "range": 9, "radius": 0.1, "group": "c3_sedate"},
   {"at": [71.4, 26.8, -87.0], "color": [1, 0.66, 0.36], "power": 16, "range": 9, "radius": 0.08, "group": "c3_exit"},
   {"at": [49.5, 26.6, -98.3], "color": [1, 0.66, 0.36], "power": 5, "range": 4, "radius": 0.08, "group": "c3_sleepers"},
   {"at": [53.0, 26.6, -98.3], "color": [1, 0.66, 0.36], "power": 5, "range": 4, "radius": 0.08, "group": "c3_sleepers"},

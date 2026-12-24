@@ -336,6 +336,7 @@ impl Driver {
         self.steer(deck(30.9, 64.0), false)?;
         self.steer(deck(29.0, 64.0), false)?;
         self.steer(deck(28.4, 69.0), false)?;
+        self.until("the bell to be free", 15.0, |s| s.point_on("bell_rope"))?;
         self.use_point("bell_rope")?;
         self.until("the hatch", 10.0, |s| s.is("hatch_open"))?;
         self.steer(deck(30.0, 69.5), false)?;

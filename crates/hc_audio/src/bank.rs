@@ -192,6 +192,15 @@ impl Bank {
         });
     }
 
+    /// The same without holding up the frame: where there are no threads its files are next, one a frame.
+    pub fn soon(&mut self, i: usize) {
+        if cfg!(target_arch = "wasm32") {
+            self.todo.extend((0..self.sounds[i].files.len()).map(|k| (i, k)));
+        } else {
+            self.want(i);
+        }
+    }
+
     pub fn poll(&mut self) {
         if let Some((i, k)) = self.todo.pop() {
             let s = &mut self.sounds[i];

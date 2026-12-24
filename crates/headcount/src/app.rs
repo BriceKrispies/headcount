@@ -106,6 +106,8 @@ struct App {
     owed: f32,
     time: f32,
     saving: Option<JoinHandle<()>>,
+    /// Set where a save was written in vain; the player is told once for each.
+    unsaved: Arc<std::sync::atomic::AtomicBool>,
     /// The kit key is to be pressed for the player on the next tick.
     press_kit: bool,
     quit: bool,
@@ -163,6 +165,7 @@ impl App {
             owed: 0.0,
             time: 0.0,
             saving: None,
+            unsaved: Default::default(),
             press_kit: false,
             quit: false,
             failed: None,
@@ -342,9 +345,11 @@ impl App {
         let Some(g) = &self.game else { return };
         let (store, state, chapter, name) =
             (self.store.clone(), g.sim.s.clone(), g.sim.level.chapter, g.checkpoint.clone());
+        let unsaved = self.unsaved.clone();
         let write = move || {
             if let Err(e) = store.autosave(chapter, &name, &state) {
                 log::error!("autosave: {e:#}");
+                unsaved.store(true, std::sync::atomic::Ordering::Relaxed);
             }
         };
         if cfg!(target_arch = "wasm32") {
@@ -477,6 +482,7 @@ impl App {
                 o.apply(&self.settings);
                 if let Err(e) = self.settings.save(&self.dir) {
                     log::error!("settings: {e:#}");
+                    self.menus.say("These settings could not be kept. They last until you leave.");
                 }
             }
             Command::Play(id) => sounds::ui(&mut self.audio, &id),
@@ -711,6 +717,9 @@ impl App {
             g.eye = g.sim.s.player.eye();
             g.sim.step(&i);
             events.append(&mut g.sim.events);
+            if self.unsaved.swap(false, std::sync::atomic::Ordering::Relaxed) {
+                events.push(Event::Cue("unsaved".into()));
+            }
         }
         events
     }

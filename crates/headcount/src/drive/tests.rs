@@ -129,6 +129,22 @@ fn an_empty_driver_does_not_end_the_game() {
     d.finish_arrivals().unwrap();
 }
 
+/// Straight to the workshop door: it keeps shut until the Porter has taken the case behind whoever stands there.
+#[test]
+fn the_porters_pass_is_not_missed_at_the_workshop_door() {
+    let mut d = quiet("ch1");
+    d.sim.set("entered_gate");
+    d.sim.set("has_tag");
+    d.sim.lock("workshop_door", false);
+    d.sim.s.player.pos = Vec3::new(-3.0, 0.05, -4.0);
+    d.walk(Vec3::new(-3.0, 0.0, -7.6), 0.4).unwrap();
+    d.wait(0.5).unwrap();
+    assert!(d.sim.is("gate_porter") && d.sim.s.doors["workshop_door"].locked);
+    d.until("the case taken", 6.0, |s| s.is("gate_porter_takes")).unwrap();
+    d.until("the door", 3.0, |s| !s.s.doors["workshop_door"].locked).unwrap();
+    d.door("workshop_door").unwrap();
+}
+
 /// Points bolted open with nothing to fetch: it stops there, works the bolt out, and lets go when hit in the wrist.
 #[test]
 fn the_porter_draws_a_bolt_left_in_its_points() {

@@ -60,7 +60,7 @@ fn garden(s: &mut Sim) {
     if out > 1.0 {
         s.host("ch2_host_seat", 25.0);
     }
-    if out > 8.0 && !s.is("ch2_eli") && !s.within("salon") {
+    if out > 8.0 && !s.is("ch2_eli") && !s.within("salon") && s.mech("garden_sun") < 0.1 {
         s.say_once("ch2_mara_rest");
     }
     if s.is("ch2_out") && (out > 15.0 || s.is("ch2_dinner")) && s.set("ch2_trees") {
@@ -220,6 +220,14 @@ fn salon(s: &mut Sim) {
     }
     if inside && near && s.set("ch2_met_ivo") {
         s.moot("ch2_ivo_please");
+        // What Eli remembers waits until there is quiet for it; the carpet is no longer underfoot.
+        s.moot("ch2_jo_patch");
+        for l in ["ch2_eli_seat", "ch2_eli_bag"] {
+            if s.s.talk.queue.iter().any(|q| q == l) {
+                s.moot(l);
+                s.set(&format!("{l}_held"));
+            }
+        }
         s.answer("ch2_ivo_hello");
         s.answer("ch2_ivo_cutter");
         s.actor("ivo").look = "player".into();
@@ -453,8 +461,21 @@ fn follow_lamp(s: &mut Sim) {
     s.step_usher(FOLLOWER);
     let Some(u) = s.usher(FOLLOWER) else { return };
     if lit && u.mode == Mode::Follow {
-        s.say_once("ch2_jo_attendant");
-        s.say_once("ch2_ivo_attendant");
+        if s.set("ch2_attendant_named") {
+            // Over anything but his own word about the feeds, which the player needs whole.
+            if s.s.talk.now.as_deref() == Some("ch2_ivo_feeds") {
+                s.answer("ch2_ivo_attendant");
+            } else {
+                s.s.talk.interrupt("ch2_ivo_attendant");
+            }
+        }
+    }
+    if s.since("ch2_panel_open") > 3.0 && !s.s.talk.busy() {
+        for l in ["ch2_eli_seat", "ch2_eli_bag"] {
+            if s.is(&format!("{l}_held")) {
+                s.say_once(l);
+            }
+        }
     }
     if lit || u.mode != Mode::Seated || s.within("usherbay") {
         s.open_door("usher_bay_door");

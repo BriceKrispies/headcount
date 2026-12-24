@@ -24,7 +24,7 @@ shutil.copytree("assets", out / "assets", ignore=shutil.ignore_patterns("provena
 
 text, count, bare = libraries("x86_64-pc-windows-msvc", "HEADCOUNT.exe")
 (out / "THIRD-PARTY-LICENSES.txt").write_text(text, encoding="utf8")
-shutil.copy2("ASSETS.md", out / "CREDITS.txt"); shutil.copy2("docs/PLAYER_README.txt", out / "README.txt")
+shutil.copy2("LICENSE", out / "LICENSE.txt"); shutil.copy2("ASSETS.md", out / "CREDITS.txt"); shutil.copy2("docs/PLAYER_README.txt", out / "README.txt")
 z = out.parent / f"{name}.zip"
 with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as f:
     for p in sorted(out.rglob("*")):

@@ -204,8 +204,14 @@ fn gate_round(s: &mut Sim) {
     let shelf = s.level.prop("gate_case").map_or(Vec3::ZERO, |c| c.at);
     // It waits until Mara has finished and the player looks that way, or is at the workshop's door, right beside it.
     let quiet = !s.s.talk.busy() && s.said("mara_radio");
-    if s.is("crossed_gate") && !s.is("gate_porter") && (quiet && s.sees(shelf, 16.0, 35.0) || p.z < -6.8) {
+    let at_door = p.z < -6.8;
+    if s.is("crossed_gate") && !s.is("gate_porter") && (quiet && s.sees(shelf, 16.0, 35.0) || at_door) {
         s.set("gate_porter");
+        // Whoever is at the door already hears it behind them, and the door keeps shut while the rail is in use.
+        if at_door {
+            s.lock("workshop_door", true);
+            s.set("workshop_door_waits");
+        }
         s.sound("porter_rail_squeal", s.level.paths["rail_gate"][0]);
     }
     let t = s.since("gate_porter");
@@ -213,6 +219,10 @@ fn gate_round(s: &mut Sim) {
     s.set_mech("gate_rail", moving as u8 as f32);
     if s.after("gate_porter", 2.8, "gate_porter_reaches") {
         s.sound("porter_servo", shelf);
+    }
+    if s.is("workshop_door_waits") && t > 5.4 {
+        s.unset("workshop_door_waits");
+        s.lock("workshop_door", false);
     }
     if s.after("gate_porter", 4.0, "gate_porter_takes") {
         s.sound("porter_clamp", shelf);

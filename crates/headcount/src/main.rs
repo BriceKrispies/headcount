@@ -1,3 +1,4 @@
+#![cfg_attr(target_arch = "wasm32", allow(dead_code))]
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 mod app;
 mod bake;

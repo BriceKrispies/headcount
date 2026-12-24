@@ -7,7 +7,7 @@ START
   Windows 10 or 11, 64-bit, with a graphics card that supports Vulkan or DirectX 12.
   The game runs offline and sends nothing anywhere.
 
-KEYS (all can be changed under Settings)
+KEYS (can be changed under Settings; those shown inside the open field kit are fixed)
   W A S D       walk                 E             use, pick up
   Shift         sprint               Left mouse    fire
   Ctrl          crouch               Right mouse   aim

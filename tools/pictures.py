@@ -11,12 +11,12 @@ MOMENTS = {
     "ch1": ("I  ARRIVALS", ["tunnel_lit+1.5", "gate_porter_reaches+0.6", "host_greets+2", "porter_clamped+0.5"]),
     "ch2": ("II  PROMENADE", ["ch2_has_cutter+-0.3", "usher1_jammed+0.4", "ch2_balcony+4", "ch2_reveal+2"]),
     "ch3": ("III  INFIRMARY", ["c3_orderly_warned+1.5", "c3_matron_start+2", "c3_matron_reaching+4", "c3_vented+1"]),
-    "ch4": ("IV  MUSTER", ["c4_saw_crawler+0.5", "c4_all_in+3", "c4_muster+4", "c4_hunt+2"]),
-    "ch5": ("V  DEPARTURE", ["garden_seated+1.6", "bridge_reached+2", "bridged01+1.5#30.9,1.62,58.0,181,-2", "last_turn+4.5"]),
+    "ch4": ("IV  MUSTER", ["c4_saw_crawler+0.5", "c4_all_in+3", "c4_muster+4", "c4_muster+9"]),
+    "ch5": ("V  DEPARTURE", ["garden_seated+1.6", "bridge_reached+2", "bridged01+1.5#30.9,1.62,58.0,181,-2", "last_turn+8"]),
 }
 SINGLE = {
     "arrivals": ("ch1", "porter_comes+8.2#1.2,1.64,-29.6,-25,6"),
-    "gate-12": ("ch1", "noticed_case+17#2.05,1.62,-0.35,-137,-12"),
+    "gate-12": ("ch1", "mara_lifts+-0.3#2.3,1.65,0.6,-130,-9"),
     "matron": ("ch3", "c3_matron_reaching+4#54.84,25.66,-85.11,351,8"),
     "captain": ("ch5", "bridged01+1.5#30.9,1.62,58.0,181,-2"),
 }

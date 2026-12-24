@@ -552,7 +552,9 @@ fn drives(s: &mut Sim) {
                 s.say("mara_bell");
             }
         }
-        s.point("bell_rope", !dark);
+        // It was to be his: the rope is not to be had before she has said so.
+        let hers = s.said("mara_bell");
+        s.point("bell_rope", !dark && hers);
     }
     if s.used("bell_rope") && s.set("rung") {
         s.point("bell_rope", false);

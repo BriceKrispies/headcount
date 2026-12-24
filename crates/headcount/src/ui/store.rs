@@ -49,6 +49,12 @@ pub mod disk {
         let text = std::str::from_utf8(bytes)?;
         shelf()?.set_item(&key(to), text).map_err(|_| anyhow!("the browser's store is full or closed"))
     }
+
+    pub fn remove(p: &Path) {
+        if let Ok(s) = shelf() {
+            let _ = s.remove_item(&key(p));
+        }
+    }
 }
 
 const VERSION: u32 = 1;
@@ -61,9 +67,20 @@ pub fn write_atomic(path: &Path, bytes: &[u8], good: impl Fn(&[u8]) -> bool) -> 
     if let Ok(old) = disk::read(path)
         && good(&old)
     {
-        disk::put(&path.with_extension("bak"), &old).with_context(|| path.display().to_string())?;
+        let kept = disk::put(&path.with_extension("bak"), &old).with_context(|| path.display().to_string());
+        // A browser's store may have no room for a second copy. It replaces a value whole or not at all, so the
+        // save itself is safe without one.
+        if !cfg!(target_arch = "wasm32") {
+            kept?;
+        }
     }
-    disk::put(path, bytes).with_context(|| path.display().to_string())
+    let done = disk::put(path, bytes);
+    #[cfg(target_arch = "wasm32")]
+    let done = done.or_else(|_| {
+        disk::remove(&path.with_extension("bak"));
+        disk::put(path, bytes)
+    });
+    done.with_context(|| path.display().to_string())
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]

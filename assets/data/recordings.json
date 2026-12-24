@@ -1,0 +1,70 @@
+{
+  "arrivals_desk": {
+    "title": "Arrivals desk, night shift",
+    "who": "Desk clerk",
+    "text": [
+      "It moved the Hendersons' bags twice tonight. They hadn't asked.",
+      "I tied an old tag to a crate to see. It dropped everything and came for the crate.",
+      "I don't think it knows what's in anything. It only reads the tags."
+    ]
+  },
+  "ch2_gardener": {
+    "title": "Garden log",
+    "who": "Steward, winter garden",
+    "text": [
+      "Trees are the same height as at boarding. I've stopped measuring.",
+      "Electrician says the grille by the salon board is loose. You can see all three leads through it: blue, red, yellow.",
+      "He says whatever you do, leave red alone, or you're taking the stairs."
+    ]
+  },
+  "ch2_projectionist": {
+    "title": "Projection booth, last showing",
+    "who": "Projectionist",
+    "text": [
+      "The Vale boy watches my window more than the film.",
+      "If you turn my lamp until the light shows from his seat, that's the panel with my bits behind it.",
+      "Don't tell the purser."
+    ]
+  },
+  "ward_round": {
+    "title": "Ward round, third night",
+    "who": "Night nurse",
+    "text": [
+      "It can't find you if you don't make a noise. It's the ones who call for me it goes to.",
+      "I've told them to keep still. I drop a pan at the far end when I need to get past."
+    ]
+  },
+  "plant_fitter": {
+    "title": "Plant fitter's note to himself",
+    "who": "Oxygen fitter",
+    "text": [
+      "Test stand: she won't count a patient until the warmth's held a full quarter minute. A road flare dies first.",
+      "Use the long sleeve. And stand at the head end when the needle's up."
+    ]
+  },
+  "c4_purser": {
+    "title": "Laundry, purser's dictation",
+    "who": "Assistant purser",
+    "text": [
+      "Drum by the lobby is dead again. Ivo says don't wait for parts, clip your own cell on the socket.",
+      "One good thing. While it's on a cell the ship can't find it to turn it."
+    ]
+  },
+  "c4_ruth": {
+    "title": "Cabin C12",
+    "who": "Ruth Lindqvist",
+    "text": [
+      "If you hear me say yes to something, look at my mouth.",
+      "I answered breakfast from the ceiling this morning. I was still asleep."
+    ]
+  },
+  "ground_crew": {
+    "title": "Bridge log, ground crew",
+    "who": "Ground crew lead",
+    "text": [
+      "Third time this month the Captain's tried to hold a ship that was cleared to go.",
+      "Put the lamp on the plate and it opens. Any heat will. It can't not.",
+      "Kid with a yellow case asked me what the bell was for. I said it means everybody's on. He wanted to ring it."
+    ]
+  }
+}

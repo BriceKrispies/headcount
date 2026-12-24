@@ -1,0 +1,655 @@
+[
+ {
+  "id": "font.mono",
+  "title": "IBM Plex Mono (IBMPlexMono-Regular.ttf)",
+  "creator": "Mike Abbink, Bold Monday",
+  "url": "https://fonts.google.com/specimen/ibmplexmono",
+  "license": "SIL Open Font License 1.1",
+  "license_url": "https://openfontlicense.org/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "IBMPlexMono-Regular.ttf": "6a3412f058c7d8dfd9170c41e85ade48e5156ecb89356110ca57a0a27734af46"
+  },
+  "files": [
+   "assets/fonts/mono.ttf"
+  ],
+  "changes": "copied unchanged from the google/fonts repository",
+  "credit_required": false,
+  "source_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/IBMPlexMono-Regular.ttf"
+ },
+ {
+  "id": "font.sign",
+  "title": "Barlow Condensed (BarlowCondensed-SemiBold.ttf)",
+  "creator": "Jeremy Tribby",
+  "url": "https://fonts.google.com/specimen/barlowcondensed",
+  "license": "SIL Open Font License 1.1",
+  "license_url": "https://openfontlicense.org/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "BarlowCondensed-SemiBold.ttf": "7b619d14bc2327509a9ef32b0890f709626f7ecc9ff61191c2a4314c5499d2d9"
+  },
+  "files": [
+   "assets/fonts/sign.ttf"
+  ],
+  "changes": "copied unchanged from the google/fonts repository",
+  "credit_required": false,
+  "source_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-SemiBold.ttf"
+ },
+ {
+  "id": "font.sign_bold",
+  "title": "Barlow Condensed (BarlowCondensed-Bold.ttf)",
+  "creator": "Jeremy Tribby",
+  "url": "https://fonts.google.com/specimen/barlowcondensed",
+  "license": "SIL Open Font License 1.1",
+  "license_url": "https://openfontlicense.org/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "BarlowCondensed-Bold.ttf": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65"
+  },
+  "files": [
+   "assets/fonts/sign_bold.ttf"
+  ],
+  "changes": "copied unchanged from the google/fonts repository",
+  "credit_required": false,
+  "source_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Bold.ttf"
+ },
+ {
+  "id": "font.ui",
+  "title": "Source Sans 3 (SourceSans3[wght].ttf)",
+  "creator": "Paul D. Hunt",
+  "url": "https://fonts.google.com/specimen/sourcesans3",
+  "license": "SIL Open Font License 1.1",
+  "license_url": "https://openfontlicense.org/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "SourceSans3[wght].ttf": "042fe2cc0b933e328410d7acbd0aa6a1873dca5aef81875f4bc214b08825c7b9"
+  },
+  "files": [
+   "assets/fonts/ui.ttf"
+  ],
+  "changes": "static instance at wght 400 made with fontTools.varLib.instancer",
+  "credit_required": false,
+  "source_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/sourcesans3/SourceSans3%5Bwght%5D.ttf"
+ },
+ {
+  "id": "space.planet_color",
+  "title": "The planet below the Meridian (authored)",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Project-authored (no third-party material)",
+  "license_url": "",
+  "downloaded": "2026-12-24",
+  "sha256": null,
+  "files": [
+   "assets/textures/space/planet_color.jpg"
+  ],
+  "changes": "Made from noise on the sphere by tools/make_planet.py.",
+  "credit_required": false
+ },
+ {
+  "id": "space.ring",
+  "title": "Planet ring strip (authored)",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Project-authored",
+  "license_url": "",
+  "downloaded": "2026-12-23",
+  "sha256": null,
+  "files": [
+   "assets/textures/space/ring.png"
+  ],
+  "changes": "Authored: 1024x8 RGBA radial strip with a Cassini-like gap and soft edges.",
+  "credit_required": false
+ },
+ {
+  "id": "space.stars",
+  "title": "Star field (authored)",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Project-authored",
+  "license_url": "",
+  "downloaded": "2026-12-23",
+  "sha256": null,
+  "files": [
+   "assets/textures/space/stars.jpg"
+  ],
+  "changes": "Authored: 2048x1024 equirectangular, many faint stars, a few bright ones, faint tilted milky band.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.bark",
+  "title": "Bark Brown 02",
+  "creator": "Rob Tuytel (All)",
+  "url": "https://polyhaven.com/a/bark_brown_02",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "bark_brown_02_diff_1k.jpg": "920fa0bed0c9d78c1d530e99795113afd532d7db746de440f4a85d7c83ed0f1a",
+   "bark_brown_02_nor_gl_1k.jpg": "0d5e691e8ad8bcd093a3587887fda2a6b4a948b5708a4f256f7919584c6eb857",
+   "bark_brown_02_arm_1k.jpg": "6bd86d37b3b9b40cc30a4b661e382ec41fa7463a8b1144ff44708b19fa675af1"
+  },
+  "files": [
+   "assets/textures/bark/color.jpg",
+   "assets/textures/bark/normal.jpg",
+   "assets/textures/bark/orm.jpg"
+  ],
+  "changes": "1K JPG Diffuse colour map normalised (hue kept, mean linear luminance 0.55); normal map and ARM used as orm (R occlusion, G roughness, B metallic); JPEG q92.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.brushed_metal",
+  "title": "Metal 009",
+  "creator": "ambientCG",
+  "url": "https://ambientcg.com/a/Metal009",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "Metal009_1K-JPG.zip": "1b1970219b40fe707e7194b28702f1a65b0d227bbea56da69dfbc8d8b5cfcb5e",
+   "Metal009_1K-JPG_Color.jpg": "e066e240ad0eaab6a73fb0f40fa7caa94365160770331babc91de2e8ce6a986f",
+   "Metal009_1K-JPG_Metalness.jpg": "843102638fa0a5bf897888868877efab8ccdc4cb84a48e57bdb52bfb30f5e714",
+   "Metal009_1K-JPG_NormalGL.jpg": "45c7c88685e6b44da7e8d25e2cf6d8645d42209793ccc4354e68c16cdae15d62",
+   "Metal009_1K-JPG_Roughness.jpg": "6d06dfe8c240d3b6f33030740110284245bd8aefb2e10e8eb0c563444d9c0c5b"
+  },
+  "files": [
+   "assets/textures/brushed_metal/color.jpg",
+   "assets/textures/brushed_metal/normal.jpg",
+   "assets/textures/brushed_metal/orm.jpg"
+  ],
+  "changes": "1K JPG Color colour map normalised (hue mostly removed, mean linear luminance 0.8); normal map and packed Ambient occlusion/Roughness/Metalness used as orm (R occlusion, G roughness, B metallic); JPEG q92.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.canvas",
+  "title": "Hessian 230",
+  "creator": "colormass (Photography), Rico Cilliers (Processing)",
+  "url": "https://polyhaven.com/a/hessian_230",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "hessian_230_diff_1k.jpg": "ef9ac1a0129b6d0f44b6d5beb68db7be7a0adf11e09fe52fd2cdc9370b27d4ba",
+   "hessian_230_nor_gl_1k.jpg": "6d5a6d23c880dbaae98477ed33dbd5d7c0eeda910a39319aec2d0014892974aa",
+   "hessian_230_arm_1k.jpg": "963ba03b3583a9dcc3a10181a9042de63aec019ee1a8a89c8be77d33a2f6b691"
+  },
+  "files": [
+   "assets/textures/canvas/color.jpg",
+   "assets/textures/canvas/normal.jpg",
+   "assets/textures/canvas/orm.jpg"
+  ],
+  "changes": "1K JPG Diffuse colour map normalised (hue mostly removed, mean linear luminance 0.8); normal map and ARM used as orm (R occlusion, G roughness, B metallic); JPEG q92.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.carpet",
+  "title": "Dirty Carpet",
+  "creator": "Rohit Seervi (All)",
+  "url": "https://polyhaven.com/a/dirty_carpet",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "dirty_carpet_diff_1k.jpg": "b0ef2b248cb7dfa1d33f1b2215fb3b83e815527d4091a2c3a423bdcd63bef60a",
+   "dirty_carpet_nor_gl_1k.jpg": "ba96f6f098ac64456f4cc310469200ff702596a9070d2553f990da8f7b86d29f",
+   "dirty_carpet_arm_1k.jpg": "c7d89d591dcc3691d28cec7eddb3a75126a1e0a49e9808b521c7c33450f9e50e"
+  },
+  "files": [
+   "assets/textures/carpet/color.jpg",
+   "assets/textures/carpet/normal.jpg",
+   "assets/textures/carpet/orm.jpg"
+  ],
+  "changes": "1K JPG Diffuse colour map normalised (hue mostly removed, mean linear luminance 0.8); normal map and ARM used as orm (R occlusion, G roughness, B metallic); JPEG q92.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.concrete",
+  "title": "Concrete",
+  "creator": "Rob Tuytel (All)",
+  "url": "https://polyhaven.com/a/concrete",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "concrete_diff_1k.jpg": "046c0e2aebe31e6043a6bc074e779f6a345f1d823d0ca1c69446c5cabadefa8a",
+   "concrete_nor_gl_1k.jpg": "298a0e93040c9d76d239a894bdf28a9787755ea5f22baa068ffa8075369ee428",
+   "concrete_arm_1k.jpg": "98bd4ffb8ec52620b1053f6f576f1154caf20ee7a8786721724ea169b16582e0"
+  },
+  "files": [
+   "assets/textures/concrete/color.jpg",
+   "assets/textures/concrete/normal.jpg",
+   "assets/textures/concrete/orm.jpg"
+  ],
+  "changes": "1K JPG Diffuse colour map normalised (hue kept, mean linear luminance 0.55); normal map and ARM used as orm (R occlusion, G roughness, B metallic); JPEG q92.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.corduroy",
+  "title": "Ribbed Corduroy",
+  "creator": "colormass (Photography), Rico Cilliers (Processing)",
+  "url": "https://polyhaven.com/a/ribbed_corduroy",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "ribbed_corduroy_diff_1k.jpg": "4ca8faa90670d9ac921bc0d8a7edebbe6cd807078fa2ba0a5362c962206f70fe",
+   "ribbed_corduroy_nor_gl_1k.jpg": "cbf7ca6506678e40dd8388be8402e900e375c7c35fe069874367433d7f8cc773",
+   "ribbed_corduroy_arm_1k.jpg": "f3519741295a8c8fb5aea83bfe854909c7cad5e88733399d718f3045b7213493"
+  },
+  "files": [
+   "assets/textures/corduroy/color.jpg",
+   "assets/textures/corduroy/normal.jpg",
+   "assets/textures/corduroy/orm.jpg"
+  ],
+  "changes": "1K JPG Diffuse colour map normalised (hue mostly removed, mean linear luminance 0.8); normal map and ARM used as orm (R occlusion, G roughness, B metallic); JPEG q92.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.flat",
+  "title": "flat (authored)",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Project-authored (no third-party material)",
+  "license_url": "",
+  "downloaded": "2026-12-23",
+  "sha256": null,
+  "files": [
+   "assets/textures/flat/color.jpg",
+   "assets/textures/flat/normal.jpg",
+   "assets/textures/flat/orm.jpg"
+  ],
+  "changes": "Authored procedurally by tools/fetch_textures.py (flat); colour normalised to mean linear luminance flat target 1.0.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.foam",
+  "title": "foam (authored)",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Project-authored (no third-party material)",
+  "license_url": "",
+  "downloaded": "2026-12-23",
+  "sha256": null,
+  "files": [
+   "assets/textures/foam/color.jpg",
+   "assets/textures/foam/normal.jpg",
+   "assets/textures/foam/orm.jpg"
+  ],
+  "changes": "Authored procedurally by tools/fetch_textures.py (foam); colour normalised to mean linear luminance neutral target 0.8.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.knit",
+  "title": "knit (authored)",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Project-authored (no third-party material)",
+  "license_url": "",
+  "downloaded": "2026-12-23",
+  "sha256": null,
+  "files": [
+   "assets/textures/knit/color.jpg",
+   "assets/textures/knit/normal.jpg",
+   "assets/textures/knit/orm.jpg"
+  ],
+  "changes": "Authored procedurally by tools/fetch_textures.py (knit); colour normalised to mean linear luminance neutral target 0.8.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.leaf",
+  "title": "Forest Leaves 03",
+  "creator": "Rob Tuytel (Processing), Dimitrios Savva (Photography)",
+  "url": "https://polyhaven.com/a/forest_leaves_03",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "forest_leaves_03_diff_1k.jpg": "9e6604b5958dfa46a6353a8358774e0d35dc0b8dd4c926570eef3134d7d9d92c",
+   "forest_leaves_03_nor_gl_1k.jpg": "b3055048b1f1ef26cd2b42ce7abea1e17f875e8fd31e449fe132546ab102f9d9",
+   "forest_leaves_03_arm_1k.jpg": "6e712345b46d7642f11f83dfd71b61dd810dc217300e0e5ef1d3862aff38856a"
+  },
+  "files": [
+   "assets/textures/leaf/color.jpg",
+   "assets/textures/leaf/normal.jpg",
+   "assets/textures/leaf/orm.jpg"
+  ],
+  "changes": "1K JPG Diffuse colour map normalised (hue kept, mean linear luminance 0.55); normal map and ARM used as orm (R occlusion, G roughness, B metallic); JPEG q92.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.leather",
+  "title": "Brown Leather",
+  "creator": "Rob Tuytel (All)",
+  "url": "https://polyhaven.com/a/brown_leather",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "brown_leather_albedo_1k.jpg": "7e9e1d6566d1fd91d4ceb4966c4820361e85d53a7a828b6bab3b2a093a876cd1",
+   "brown_leather_nor_gl_1k.jpg": "506a0b7650c2dea285e247f26ed2d0d6ec38fc10dd584359f0d203e9c082236d",
+   "brown_leather_arm_1k.jpg": "8f40d242830b2c1310470abfaf2df15f52658d01c21d97dd96f0679589677de1"
+  },
+  "files": [
+   "assets/textures/leather/color.jpg",
+   "assets/textures/leather/normal.jpg",
+   "assets/textures/leather/orm.jpg"
+  ],
+  "changes": "1K JPG Diffuse colour map normalised (hue mostly removed, mean linear luminance 0.8); normal map and ARM used as orm (R occlusion, G roughness, B metallic); JPEG q92.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.linen",
+  "title": "Rough Linen",
+  "creator": "colormass (Photography), Rico Cilliers (Processing)",
+  "url": "https://polyhaven.com/a/rough_linen",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "rough_linen_diff_1k.jpg": "04897d7611d7390ddf5b2c6f7273f448dfc48341fdbd1f4f207fa30b331d7f57",
+   "rough_linen_nor_gl_1k.jpg": "e2402166d1a489f7414814e69e1836ab672aa24e30bec2d41fea356f81687e53",
+   "rough_linen_arm_1k.jpg": "e1ca6b51ed62834063253e08f8f2e23836aa00d72675b960ddd8e608d9f0c7e6"
+  },
+  "files": [
+   "assets/textures/linen/color.jpg",
+   "assets/textures/linen/normal.jpg",
+   "assets/textures/linen/orm.jpg"
+  ],
+  "changes": "1K JPG Diffuse colour map normalised (hue mostly removed, mean linear luminance 0.8); normal map and ARM used as orm (R occlusion, G roughness, B metallic); JPEG q92.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.metal_grate",
+  "title": "Metal Grate Rusty",
+  "creator": "Rob Tuytel (Processing), Dimitrios Savva (Photography)",
+  "url": "https://polyhaven.com/a/metal_grate_rusty",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "metal_grate_rusty_diff_1k.jpg": "dc24176c7cdc8f526611fca206e852179b5fe2be157eea8a180ddd8985347df8",
+   "metal_grate_rusty_nor_gl_1k.jpg": "3bb15a5408a33b6291a7d6ded358c1426d4d3d166bd0ff43c14c4102e1638483",
+   "metal_grate_rusty_arm_1k.jpg": "d75ec65ba553a53faa8a16ba2a02dff1095d162f951d1ddd7566d4272ebf643b"
+  },
+  "files": [
+   "assets/textures/metal_grate/color.jpg",
+   "assets/textures/metal_grate/normal.jpg",
+   "assets/textures/metal_grate/orm.jpg"
+  ],
+  "changes": "1K JPG Diffuse colour map normalised (hue mostly removed, mean linear luminance 0.8); normal map and ARM used as orm (R occlusion, G roughness, B metallic); JPEG q92.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.painted_metal",
+  "title": "painted_metal (authored)",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Project-authored (no third-party material)",
+  "license_url": "",
+  "downloaded": "2026-12-23",
+  "sha256": null,
+  "files": [
+   "assets/textures/painted_metal/color.jpg",
+   "assets/textures/painted_metal/normal.jpg",
+   "assets/textures/painted_metal/orm.jpg"
+  ],
+  "changes": "Authored procedurally by tools/fetch_textures.py (painted_metal); colour normalised to mean linear luminance neutral target 0.8.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.paper",
+  "title": "Paper 001",
+  "creator": "ambientCG",
+  "url": "https://ambientcg.com/a/Paper001",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "Paper001_1K-JPG.zip": "5be094ffad8a6343ed96ec728e6eda3d84ae542cd2b16c32bc2ad67bb57a0013",
+   "Paper001_1K-JPG_Color.jpg": "e8db6f5b91f7882f4711ab5b2dc5c2e91f822d4f80a7d0081991532cf5cd9b9a",
+   "Paper001_1K-JPG_NormalGL.jpg": "ae083d9d11e13f686d1de0b5ba30518c3ecac6ec5ec06c2016462c9eb197c0dd",
+   "Paper001_1K-JPG_Roughness.jpg": "28bcbbc7648ff0f99a47417b272bf98ae130126f74e8e5de640b7c2defd4e855"
+  },
+  "files": [
+   "assets/textures/paper/color.jpg",
+   "assets/textures/paper/normal.jpg",
+   "assets/textures/paper/orm.jpg"
+  ],
+  "changes": "1K JPG Color colour map normalised (hue mostly removed, mean linear luminance 0.8); normal map and packed Ambient occlusion/Roughness/Metalness used as orm (R occlusion, G roughness, B metallic); JPEG q92.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.porcelain",
+  "title": "Porcelain 001",
+  "creator": "ambientCG",
+  "url": "https://ambientcg.com/a/Porcelain001",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "Porcelain001_1K-JPG.zip": "4fb7c0386261da4f4fe5865866fa958f0f396554456f03e09d75ae9db590bb0f",
+   "Porcelain001_1K-JPG_Color.jpg": "a691a2aafaf8daf15a72e09ebd939acaaf1f0b62f92a5b373e97b5d6b1d27c95",
+   "Porcelain001_1K-JPG_NormalGL.jpg": "0cedb482e7a2c5e3098852aa47c2ab72eba24bdc56aa6c412863a776ec745654",
+   "Porcelain001_1K-JPG_Roughness.jpg": "5f54e6e6772c9576bd1d6b3dc7eacd2fd7c2f7790564913b73481f1f4b4995a5"
+  },
+  "files": [
+   "assets/textures/porcelain/color.jpg",
+   "assets/textures/porcelain/normal.jpg",
+   "assets/textures/porcelain/orm.jpg"
+  ],
+  "changes": "1K JPG Color colour map normalised (hue mostly removed, mean linear luminance 0.8); normal map and packed Ambient occlusion/Roughness/Metalness used as orm (R occlusion, G roughness, B metallic); JPEG q92.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.rubber_floor",
+  "title": "rubber_floor (authored)",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Project-authored (no third-party material)",
+  "license_url": "",
+  "downloaded": "2026-12-23",
+  "sha256": null,
+  "files": [
+   "assets/textures/rubber_floor/color.jpg",
+   "assets/textures/rubber_floor/normal.jpg",
+   "assets/textures/rubber_floor/orm.jpg"
+  ],
+  "changes": "Authored procedurally by tools/fetch_textures.py (rubber_floor); colour normalised to mean linear luminance neutral target 0.8.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.rusty_metal",
+  "title": "Rusty Metal 02",
+  "creator": "Rob Tuytel (All)",
+  "url": "https://polyhaven.com/a/rusty_metal_02",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "rusty_metal_02_diff_1k.jpg": "adaf094391518b6afe787a123942110aa88ef521c844f970b124420f5ed5d3d9",
+   "rusty_metal_02_nor_gl_1k.jpg": "995197a62cac6fbb000e6e6591a3330a3b77ef069c4ac58f505b586b9bdbd97b",
+   "rusty_metal_02_arm_1k.jpg": "2982943ffe3273a65bf788b77fc0c7a4fd8227824386d065d13a8c8c0e07db10"
+  },
+  "files": [
+   "assets/textures/rusty_metal/color.jpg",
+   "assets/textures/rusty_metal/normal.jpg",
+   "assets/textures/rusty_metal/orm.jpg"
+  ],
+  "changes": "1K JPG Diffuse colour map normalised (hue kept, mean linear luminance 0.55); normal map and ARM used as orm (R occlusion, G roughness, B metallic); JPEG q92.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.scratched_metal",
+  "title": "Metal 038",
+  "creator": "ambientCG",
+  "url": "https://ambientcg.com/a/Metal038",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "Metal038_1K-JPG.zip": "804a0e45cc923c71277f89b7e1a7b95bd8786899254e43692eb781b8c3981aae",
+   "Metal038_1K-JPG_Color.jpg": "f89631556587042a5973806c822af39928098743c28effcbab531d3dc68d7421",
+   "Metal038_1K-JPG_Metalness.jpg": "5f8ecd7ef3ac085d42b65f26c6ed099dbb8c25d687973e6bb60abd8b7e788e87",
+   "Metal038_1K-JPG_NormalGL.jpg": "0f49cbf317e84b7e0f058fa692b13c97b66daa75a77b3215bc21772cc931514e",
+   "Metal038_1K-JPG_Roughness.jpg": "d34b92bb2514c17cff0922371b63820cebfba749ecf309e6511f8c7060703a2f"
+  },
+  "files": [
+   "assets/textures/scratched_metal/color.jpg",
+   "assets/textures/scratched_metal/normal.jpg",
+   "assets/textures/scratched_metal/orm.jpg"
+  ],
+  "changes": "1K JPG Color colour map normalised (hue mostly removed, mean linear luminance 0.8); normal map and packed Ambient occlusion/Roughness/Metalness used as orm (R occlusion, G roughness, B metallic); JPEG q92.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.skin",
+  "title": "skin (authored)",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Project-authored (no third-party material)",
+  "license_url": "",
+  "downloaded": "2026-12-23",
+  "sha256": null,
+  "files": [
+   "assets/textures/skin/color.jpg",
+   "assets/textures/skin/normal.jpg",
+   "assets/textures/skin/orm.jpg"
+  ],
+  "changes": "Authored procedurally by tools/fetch_textures.py (skin); colour normalised to mean linear luminance neutral target 0.9.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.soil",
+  "title": "Farm Soil",
+  "creator": "Amal Kumar (All)",
+  "url": "https://polyhaven.com/a/farm_soil",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "farm_soil_diff_1k.jpg": "bfa2850109d1018ecb25342d9f17a5a81e826f7c67edfcaa7c878b60e62cc010",
+   "farm_soil_nor_gl_1k.jpg": "d67b68bf19c1176af28b19cbc55e13365ef4653faa7a00650fe9ffed5e03b35a",
+   "farm_soil_arm_1k.jpg": "77612d6d3ebd9229843d1e277c87a5f63583d5cbfa9e92a79f39730b8ac468a5"
+  },
+  "files": [
+   "assets/textures/soil/color.jpg",
+   "assets/textures/soil/normal.jpg",
+   "assets/textures/soil/orm.jpg"
+  ],
+  "changes": "1K JPG Diffuse colour map normalised (hue kept, mean linear luminance 0.55); normal map and ARM used as orm (R occlusion, G roughness, B metallic); JPEG q92.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.terrazzo",
+  "title": "Terrazzo Tiles",
+  "creator": "Amal Kumar (All)",
+  "url": "https://polyhaven.com/a/terrazzo_tiles",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "terrazzo_tiles_diff_1k.jpg": "462e3e719cda0472a33152523cf5ca2fc660e1c5869348be1609ba3dca12a2ef",
+   "terrazzo_tiles_nor_gl_1k.jpg": "56bbe2d960b47ddb2dc538be2953a1ad07083b017cdada1cdc7958421a6cfcd9",
+   "terrazzo_tiles_arm_1k.jpg": "f6bc98a79c33010b54759c5dba5f915179a74b78d46f7b0d03ecf4feb6347c0e"
+  },
+  "files": [
+   "assets/textures/terrazzo/color.jpg",
+   "assets/textures/terrazzo/normal.jpg",
+   "assets/textures/terrazzo/orm.jpg"
+  ],
+  "changes": "1K JPG Diffuse colour map normalised (hue mostly removed, mean linear luminance 0.8); normal map and ARM used as orm (R occlusion, G roughness, B metallic); JPEG q92.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.tiles_white",
+  "title": "Long White Tiles",
+  "creator": "Jenelle van Heerden (processing), Sergej Majboroda (photography)",
+  "url": "https://polyhaven.com/a/long_white_tiles",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "long_white_tiles_diff_1k.jpg": "0aa70e14117e9b1fbf726868675f6afa8fd62a2691f7ba3964f47796df06cd9c",
+   "long_white_tiles_nor_gl_1k.jpg": "a488ee3a2dbb81f334e191b51a43567f4ee6bb8adce5fd3ed85d5a6958fddfc1",
+   "long_white_tiles_arm_1k.jpg": "6bbaa09ff62436dd839a211d946ea2b09a07f1b5430408a415fd37bec594f829"
+  },
+  "files": [
+   "assets/textures/tiles_white/color.jpg",
+   "assets/textures/tiles_white/normal.jpg",
+   "assets/textures/tiles_white/orm.jpg"
+  ],
+  "changes": "1K JPG Diffuse colour map normalised (hue mostly removed, mean linear luminance 0.8); normal map and ARM used as orm (R occlusion, G roughness, B metallic); JPEG q92.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.wood_veneer",
+  "title": "Oak Veneer 01",
+  "creator": "Jenelle van Heerden (All)",
+  "url": "https://polyhaven.com/a/oak_veneer_01",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "sha256": {
+   "oak_veneer_01_diff_1k.jpg": "c14681f72f59f17bff568cae7a837641443b607b899f0c279cd64a5638f877a7",
+   "oak_veneer_01_nor_gl_1k.jpg": "1297acf7b4476d5ccd83cc8b27be96aa6110f7a9c3a40be0bd767bf81b17db01",
+   "oak_veneer_01_arm_1k.jpg": "8bf4f36a9ba1d5377a2fa5273a2a0763775afe511b50293d71b159d15576cf1e"
+  },
+  "files": [
+   "assets/textures/wood_veneer/color.jpg",
+   "assets/textures/wood_veneer/normal.jpg",
+   "assets/textures/wood_veneer/orm.jpg"
+  ],
+  "changes": "1K JPG Diffuse colour map normalised (hue kept, mean linear luminance 0.55); normal map and ARM used as orm (R occlusion, G roughness, B metallic); JPEG q92.",
+  "credit_required": false
+ },
+ {
+  "id": "texture.wool",
+  "title": "wool (authored)",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Project-authored (no third-party material)",
+  "license_url": "",
+  "downloaded": "2026-12-23",
+  "sha256": null,
+  "files": [
+   "assets/textures/wool/color.jpg",
+   "assets/textures/wool/normal.jpg",
+   "assets/textures/wool/orm.jpg"
+  ],
+  "changes": "Authored procedurally by tools/fetch_textures.py (felt); colour normalised to mean linear luminance neutral target 0.8.",
+  "credit_required": false
+ },
+ {
+  "id": "art.mural_liner",
+  "title": "Enamel mural: the liner over the ringed planet (authored)",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Project-authored (no third-party material)",
+  "license_url": "",
+  "downloaded": "2026-12-23",
+  "sha256": null,
+  "files": [
+   "assets/models/setpieces/mural_8x2m6.glb"
+  ],
+  "changes": "Picture drawn by assets_src/blender/setpieces.py from flat shapes; no source image. The posters in the same folder are drawn the same way.",
+  "credit_required": false
+ },
+ {
+  "id": "model.people",
+  "title": "Human Base Meshes v1.4.1",
+  "creator": "Blender Studio",
+  "url": "https://www.blender.org/download/demo-files/",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-10-25",
+  "sha256": "811f43accbb31a88266d932f8f5563b2d13586fca0ba2693aad1f5fe582b3515",
+  "files": [
+   "assets/models/people",
+   "assets/models/player/arms.glb",
+   "assets/textures/people",
+   "assets/textures/host"
+  ],
+  "changes": "The bodies every person, the arms and the Host's portrait start from; reshaped, dressed, haired, rigged and painted by assets_src/blender/people.py, mara.py, arms.py and host_face.py.",
+  "credit_required": false
+ }
+]

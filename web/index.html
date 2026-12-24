@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HEADCOUNT</title>
+<meta name="description" content="A first-person survival horror game aboard the passenger liner Meridian. Plays in the browser with WebGPU.">
+<link rel="icon" href="icon.png">
+<style>
+@font-face { font-family: Sign; src: url(sign_bold.ttf); font-display: swap; }
+@font-face { font-family: Body; src: url(ui.ttf); font-display: swap; }
+:root { --night: #0c0b0a; --cream: #f2e8d0; --amber: #f5b52e; --red: #c23a26; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--night); color: var(--cream); font: 1.125rem/1.5 Body, system-ui, sans-serif; }
+canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; outline: none; visibility: hidden; }
+.playing canvas { visibility: visible; }
+.playing { overflow: hidden; }
+.playing main { display: none; }
+main { min-height: 100%; display: grid; align-content: end; padding: clamp(1.25rem, 5vw, 4rem);
+  background: linear-gradient(to top, var(--night) 18%, #0c0b0acc 48%, #0c0b0a00 82%), url(view.jpg) center top / 100% auto no-repeat; }
+h1 { font: 400 clamp(3.5rem, 13vw, 10rem)/0.86 Sign, Impact, sans-serif; margin: 30vh 0 .5rem; }
+.board { font: 400 clamp(1rem, 2.4vw, 1.5rem)/1.2 Sign, Impact, sans-serif; letter-spacing: .14em; color: var(--amber); margin: 0 0 1.5rem; }
+p { max-width: 38em; margin: 0 0 1.5rem; }
+button { font: 400 1.625rem/1 Sign, Impact, sans-serif; letter-spacing: .04em; color: var(--night); background: var(--amber); border: 0; padding: .85rem 2.5rem; cursor: pointer; }
+button:hover:not(:disabled) { background: var(--cream); }
+button:focus-visible, a:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
+button:disabled { cursor: default; opacity: .6; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-bottom: 1.5rem; }
+progress { width: min(20rem, 60vw); height: .75rem; accent-color: var(--amber); }
+[hidden] { display: none; }
+#problem { border-left: 4px solid var(--red); padding-left: 1rem; white-space: pre-line; }
+dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .25rem 2rem; margin: 0 0 1.5rem; max-width: 60rem; padding: 0; }
+dl div { display: flex; gap: .75rem; }
+dt { color: var(--amber); min-width: 8rem; } dd { margin: 0; }
+small { font-size: 1rem; max-width: 60rem; } small a { color: inherit; }
+</style>
+</head>
+<body>
+<canvas id="game" tabindex="0" aria-label="HEADCOUNT, the game"></canvas>
+<main>
+  <h1>HEADCOUNT</h1>
+  <p class="board">ALL 2,416 PASSENGERS ACCOUNTED FOR</p>
+  <p>You are Jo Mercer, night engineer aboard the liner Meridian. The ship is counting its passengers, and it does not care whether they are alive.</p>
+  <div class="row">
+    <button id="begin">Play</button>
+    <span id="wait" hidden><progress id="bar" max="1" value="0"></progress> <span id="step" role="status"></span></span>
+  </div>
+  <p id="problem" role="alert" hidden></p>
+  <dl>
+    <div><dt>W A S D</dt><dd>walk</dd></div>
+    <div><dt>Shift, X</dt><dd>sprint, crouch</dd></div>
+    <div><dt>E</dt><dd>use, pick up</dd></div>
+    <div><dt>Mouse</dt><dd>left to fire, right to aim</dd></div>
+    <div><dt>F, R</dt><dd>second action, reload</dd></div>
+    <div><dt>Tab, M</dt><dd>field kit, deck plan</dd></div>
+    <div><dt>H</dt><dd>ask for a hint</dd></div>
+    <div><dt>Esc</dt><dd>pause, settings</dd></div>
+  </dl>
+  <small>Horror, peril, medical equipment, dead bodies, loss of a child, and flashing light, which Settings can reduce.
+  Needs a computer with a graphics card and a browser with WebGPU. The download is about SIZE MB. Games are saved in this browser.
+  <a href="https://github.com/BriceKrispies/headcount">Source and pictures</a>. <a href="credits.txt">Credits</a>, <a href="libraries.txt">libraries</a>.</small>
+</main>
+<script type="module">
+const $ = id => document.getElementById(id);
+const DATA = "PACK".split(" "), BYTES = +"LENGTH";
+
+function fail(text) {
+  document.exitPointerLock?.();
+  document.body.classList.remove("playing");
+  $("wait").hidden = true;
+  $("problem").textContent = text;
+  $("problem").hidden = false;
+}
+// Called by the game when it cannot go on. Its memory is spent, so the page has to be loaded again.
+let stopped = false;
+globalThis.headcountStopped = why => {
+  if (stopped) return;
+  stopped = true;
+  console.error(why);
+  fail(`The game has stopped. Load the page again and choose Continue; what was saved is still there.\n\n${why}`);
+};
+
+// Called by the game when its first picture is drawn.
+globalThis.headcountReady = () => {
+  if (stopped) return;
+  document.body.classList.add("playing");
+  $("game").focus();
+};
+
+// Counts what arrives, joins the parts and unpacks them.
+async function fetchPack() {
+  let got = 0;
+  const parts = DATA.map(async name => {
+    const r = await fetch(name);
+    if (!r.ok) throw new Error(`The game's data could not be fetched (${r.status}). Try again.`);
+    const chunks = [];
+    for (const reader = r.body.getReader(); ;) {
+      const { done, value } = await reader.read();
+      if (done) return new Blob(chunks);
+      chunks.push(value);
+      got += value.length;
+      $("bar").value = got / BYTES;
+      $("step").textContent = `${(got / 1e6).toFixed(0)} of ${(BYTES / 1e6).toFixed(0)} MB`;
+    }
+  });
+  const all = new Blob(await Promise.all(parts));
+  return new Uint8Array(await new Response(all.stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer());
+}
+
+$("begin").addEventListener("click", async () => {
+  $("problem").hidden = true;
+  if (!navigator.gpu) return fail("This browser does not offer WebGPU, which the game draws with. A current Chrome or Edge on a computer has it; so do recent versions of Safari and Firefox on some systems.");
+  $("begin").disabled = true;
+  $("wait").hidden = false;
+  try {
+    const [module, pack] = await Promise.all([import("./CODE.js"), fetchPack()]);
+    await module.default({ module_or_path: "./CODE_bg.wasm" });
+    $("step").textContent = "Lighting the ship. The page will not answer for a moment.";
+    $("bar").removeAttribute("value");
+    await new Promise(r => setTimeout(r, 100));
+    await module.play($("game"), pack);
+  } catch (e) {
+    console.error(e);
+    fail(typeof e === "string" ? `The game could not start: ${e}` : e.message);
+    $("begin").disabled = false;
+  }
+});
+addEventListener("contextmenu", e => { if (document.body.classList.contains("playing")) e.preventDefault(); });
+</script>
+</body>
+</html>

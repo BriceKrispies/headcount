@@ -1,0 +1,92 @@
+wait 2
+say title
+tap Enter
+wait 9
+say new game
+down KeyW
+wait 1.0
+up KeyW
+wait 0.5
+say walked
+tap Escape
+wait 0.6
+tap ArrowDown
+wait 0.3
+shot tmp/p/hm0.png
+tap Enter
+wait 1.2
+say after Save
+shot tmp/p/hm1.png
+tap Escape
+wait 0.6
+say settled
+down KeyS
+wait 1.0
+up KeyS
+turn 900 0
+wait 0.5
+say moved away
+tap Escape
+wait 0.6
+tap ArrowDown
+wait 0.2
+tap ArrowDown
+wait 0.2
+tap Enter
+wait 0.8
+shot tmp/p/hm2.png
+tap Enter
+wait 3
+say after Load
+shot tmp/p/hm3.png
+tap Escape
+wait 0.6
+tap ArrowDown
+wait 0.2
+tap ArrowDown
+wait 0.2
+tap ArrowDown
+wait 0.2
+tap ArrowDown
+wait 0.2
+tap Enter
+wait 0.8
+shot tmp/p/hm4.png
+tap Escape
+wait 0.5
+tap Escape
+wait 0.6
+tap Escape
+wait 0.6
+tap ArrowDown
+wait 0.2
+tap ArrowDown
+wait 0.2
+tap ArrowDown
+wait 0.2
+tap Enter
+wait 0.6
+shot tmp/p/hm5.png
+tap ArrowDown
+wait 0.2
+tap Enter
+wait 3
+say after Restart
+tap Escape
+wait 0.6
+tap ArrowUp
+wait 0.2
+tap Enter
+wait 0.6
+tap ArrowDown
+wait 0.2
+tap Enter
+wait 2
+say back at the title
+shot tmp/p/hm6.png
+tap ArrowDown
+wait 0.2
+tap Enter
+wait 3
+say after Continue
+quit

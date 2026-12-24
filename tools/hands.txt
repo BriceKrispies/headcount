@@ -1,0 +1,27 @@
+wait 2
+say title
+shot tmp/p/h0.png
+tap Enter
+wait 1
+say after New Game
+down KeyW
+wait 1.2
+up KeyW
+turn 600 0
+wait 0.4
+say walked and turned
+shot tmp/p/h1.png
+tap Tab
+wait 0.8
+say kit
+shot tmp/p/h2.png
+tap Tab
+wait 0.5
+tap Escape
+wait 0.6
+say paused
+shot tmp/p/h3.png
+tap Escape
+wait 0.4
+say resumed
+quit

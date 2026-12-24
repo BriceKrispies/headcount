@@ -1,0 +1,34 @@
+{
+  "sections": [
+    {
+      "heading": "Headcount",
+      "lines": ["A night aboard the passenger liner Meridian"]
+    },
+    {
+      "heading": "The roll",
+      "lines": [
+        "Jo Mercer, night engineer",
+        "Mara Vale, passenger services chief",
+        "Ivo Sen, electrician",
+        "Eli Vale",
+        "The Host"
+      ]
+    },
+    {
+      "heading": "Made with",
+      "lines": [
+        "Rust",
+        "wgpu and WGSL for drawing",
+        "winit for the window, keys and mouse",
+        "glam for geometry",
+        "Rapier for collision and walking",
+        "Kira for sound",
+        "fontdue for lettering",
+        "glTF 2.0 for models",
+        "Blender for modelling, rigging and drawings",
+        "serde for data and saved games"
+      ]
+    }
+  ],
+  "assets_heading": "Borrowed with thanks"
+}

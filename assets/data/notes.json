@@ -1,0 +1,56 @@
+{
+  "work_order": {
+    "title": "Work order 0412",
+    "who": "Bridge crew to J. Mercer, night engineer",
+    "text": [
+      "Rescue tender alongside since 02:10. The Host has refused the transfer and will not say why.",
+      "Open the manual transfer bridge at Gate 12. By hand. Do not ask it to.",
+      "Way through: service passage. If the gate door sticks there is a hand release in the luggage tunnel.",
+      "Emergency flares are in the red locker."
+    ]
+  },
+  "ch2_plan": {
+    "title": "Salon plan, first season",
+    "who": "Pencilled on the back of a menu",
+    "text": [
+      "Table seven: by the projection window. Go through the round door by the kitchen.",
+      "Refit, second season: round door walled up, booth seating taken out, carpet patched."
+    ]
+  },
+  "bed_chart": {
+    "title": "Ward chart, bed 7",
+    "who": "Night nurse",
+    "text": [
+      "Howell, S. Refused sedation 21:40. Refused again 22:15.",
+      "23:05. Gantry gave it anyway. I did not order it.",
+      "The board says he asked for it."
+    ]
+  },
+  "c4_fire_order": {
+    "title": "Laundry fire order",
+    "who": "Posted by the folding table",
+    "text": [
+      "Fire doors to the boarding hall share one pump. Opening one shuts the other.",
+      "This cannot be overridden from the bridge or by the ship.",
+      "Way drums turn by hand. With power on, they return to the ship's setting when unattended."
+    ]
+  },
+  "c4_manifest": {
+    "title": "Paper manifest, last page",
+    "who": "Mara Vale",
+    "text": [
+      "Ticks in pencil. A second tick, in pen, beside everyone she has seen with her own eyes.",
+      "Lindqvist, Ruth: two ticks. One is crossed out.",
+      "Vale, Eli: one tick."
+    ]
+  },
+  "release_card": {
+    "title": "Manual release card",
+    "who": "Ground crew, Meridian",
+    "text": [
+      "Rescue shutters open to heat at the yellow sensor. They close when it cools. No override.",
+      "Gangway brake: pin only at full extension. A pinned brake cannot be reeled in.",
+      "Return drives 01 and 02: bridge the lamp socket, then cut the conductor. Both, or the gangway is not yours."
+    ]
+  }
+}

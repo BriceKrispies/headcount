@@ -1,0 +1,4193 @@
+[
+ {
+  "kind": "source",
+  "id": "rpg_kenney",
+  "title": "50 RPG sound effects",
+  "creator": "Kenney",
+  "url": "https://opengameart.org/content/50-rpg-sound-effects",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "RPGsounds_Kenney.zip"
+  ],
+  "sha256": {
+   "RPGsounds_Kenney.zip": "3ae398ad63e293f9c450bda22d5d81c3af69c74df66fc1400f33c012c0bbc231"
+  },
+  "files": [
+   "amb_cabin.ogg",
+   "case_latch.ogg",
+   "cloth_move_1.ogg",
+   "cloth_move_2.ogg",
+   "cloth_move_3.ogg",
+   "cloth_move_4.ogg",
+   "door_hinge_close.ogg",
+   "door_hinge_open.ogg",
+   "hull_groan_1.ogg",
+   "hull_groan_2.ogg",
+   "hull_groan_3.ogg",
+   "hull_groan_4.ogg",
+   "item_pick_1.ogg",
+   "item_pick_2.ogg",
+   "item_pick_3.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 15 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "ui_kenney",
+  "title": "51 UI sound effects (buttons, switches and clicks)",
+  "creator": "Kenney",
+  "url": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "UI_SFX_Set.zip"
+  ],
+  "sha256": {
+   "UI_SFX_Set.zip": "66026b9e39859b85964dbb3ee7a2d1fc46a6a406bb3e97c8b0defee0e25fb369"
+  },
+  "files": [
+   "bolt_dry.ogg",
+   "bypass_connect.ogg",
+   "cutter_empty.ogg",
+   "flare_dry.ogg",
+   "matron_feed_cut.ogg",
+   "ui_tab.ogg",
+   "ui_tick.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 7 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "sfx100",
+  "title": "100 CC0 SFX",
+  "creator": "rubberduck",
+  "url": "https://opengameart.org/content/100-cc0-sfx",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "100-CC0-SFX_0.zip"
+  ],
+  "sha256": {
+   "100-CC0-SFX_0.zip": "a5c135878c132f1c59cca54e60061c296cd0ac27ad031ca2c41b8cd5cab3c706"
+  },
+  "files": [
+   "amb_customs.ogg",
+   "amb_gate.ogg",
+   "amb_infirmary.ogg",
+   "amb_rotunda.ogg",
+   "amb_salon.ogg",
+   "bell_ring.ogg",
+   "bolt_dry.ogg",
+   "bolt_fire_1.ogg",
+   "bolt_fire_2.ogg",
+   "bolt_fire_3.ogg",
+   "bolt_impact_metal_1.ogg",
+   "bolt_impact_metal_2.ogg",
+   "bolt_impact_metal_3.ogg",
+   "bolt_mag_out.ogg",
+   "bolt_rack.ogg",
+   "breaker_throw.ogg",
+   "cable_release.ogg",
+   "captain_shutter.ogg",
+   "cutlery_1.ogg",
+   "cutlery_2.ogg",
+   "cutlery_3.ogg",
+   "cutlery_4.ogg",
+   "door_pressure_open.ogg",
+   "equip_1.ogg",
+   "equip_2.ogg",
+   "equip_3.ogg",
+   "far_door_1.ogg",
+   "far_door_2.ogg",
+   "far_door_3.ogg",
+   "flare_land.ogg",
+   "flare_load.ogg",
+   "flare_open.ogg",
+   "fork_drop.ogg",
+   "fuse_insert.ogg",
+   "hatch_open.ogg",
+   "lever_return.ogg",
+   "lever_throw_1.ogg",
+   "lever_throw_2.ogg",
+   "lift_stop.ogg",
+   "matron_clasp.ogg",
+   "matron_screen.ogg",
+   "medkit_use.ogg",
+   "mod_remove.ogg",
+   "orderly_tape_1.ogg",
+   "orderly_tape_2.ogg",
+   "paper_1.ogg",
+   "paper_2.ogg",
+   "paper_3.ogg",
+   "plate_1.ogg",
+   "plate_2.ogg",
+   "porter_clamp_1.ogg",
+   "porter_clamp_2.ogg",
+   "porter_click.ogg",
+   "porter_tag.ogg",
+   "tag_attach.ogg",
+   "tag_tear.ogg",
+   "tender_dock.ogg",
+   "trolley_impact.ogg",
+   "usher_grab.ogg",
+   "wheel_turn.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 60 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "rpg80",
+  "title": "80 CC0 RPG SFX",
+  "creator": "rubberduck",
+  "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "80-CC0-RPG-SFX_0.zip"
+  ],
+  "sha256": {
+   "80-CC0-RPG-SFX_0.zip": "1c2f06ff4e8563b5b8b745b23cf213c1474142a69bb82bd8f5e10d9b3f7a7bbd"
+  },
+  "files": [
+   "bell_rope.ogg",
+   "door_locked.ogg",
+   "flare_fire_1.ogg",
+   "flare_fire_2.ogg",
+   "mod_fit.ogg",
+   "mod_remove.ogg",
+   "pickup_1.ogg",
+   "pickup_2.ogg",
+   "pickup_3.ogg",
+   "porter_tag.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 10 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "creature80",
+  "title": "80 CC0 creature SFX",
+  "creator": "rubberduck",
+  "url": "https://opengameart.org/content/80-cc0-creature-sfx",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "80-CC0-creature-SFX_0.zip"
+  ],
+  "sha256": {
+   "80-CC0-creature-SFX_0.zip": "5d4002eea42f278e76543bb36e8ddd2cb978588a13271984191d8228f5d26768"
+  },
+  "files": [
+   "choke.ogg",
+   "hurt_1.ogg",
+   "hurt_2.ogg",
+   "hurt_3.ogg",
+   "orderly_listen.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 5 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "breaking",
+  "title": "75 CC0 breaking / falling / hit sfx",
+  "creator": "rubberduck",
+  "url": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "sfx_breaking_and_falling.zip"
+  ],
+  "sha256": {
+   "sfx_breaking_and_falling.zip": "e6ee04d91c5f4d30cfda1260d2c9d1faf96fda36319287215fbd07bcb1a80451"
+  },
+  "files": [
+   "land.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 1 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "water40",
+  "title": "40 CC0 water / splash / slime SFX",
+  "creator": "rubberduck",
+  "url": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "water-splash-slime-sfx.zip"
+  ],
+  "sha256": {
+   "water-splash-slime-sfx.zip": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba"
+  },
+  "files": [
+   "amb_garden.ogg",
+   "drip_1.ogg",
+   "drip_2.ogg",
+   "drip_3.ogg",
+   "step_wet_1.ogg",
+   "step_wet_2.ogg",
+   "step_wet_3.ogg",
+   "step_wet_4.ogg",
+   "step_wet_5.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 9 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "loops30",
+  "title": "30 CC0 SFX loops",
+  "creator": "rubberduck",
+  "url": "https://opengameart.org/content/30-cc0-sfx-loops",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "sfx_loops.zip"
+  ],
+  "sha256": {
+   "sfx_loops.zip": "9c013474c7e56192a0d1b2840535a1e1d8b93166948d4a9f7136bb6c3d5421cd"
+  },
+  "files": [
+   "amb_oxygen.ogg",
+   "amb_tender.ogg",
+   "amb_workshop.ogg",
+   "bolt_pin.ogg",
+   "captain_arm_1.ogg",
+   "captain_arm_2.ogg",
+   "captain_arm_3.ogg",
+   "captain_arm_4.ogg",
+   "captain_die.ogg",
+   "captain_drive_cut.ogg",
+   "captain_drive_loop.ogg",
+   "captain_lens_loop.ogg",
+   "cutter_cut_loop.ogg",
+   "cutter_loop.ogg",
+   "cutter_start.ogg",
+   "cutter_stop.ogg",
+   "lift_loop.ogg",
+   "matron_feed_cut.ogg",
+   "matron_feed_loop.ogg",
+   "porter_die.ogg",
+   "porter_strain_loop.ogg",
+   "pump_loop.ogg",
+   "spool_reel.ogg",
+   "usher_jam.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 24 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "metalwood",
+  "title": "100 CC0 metal and wood SFX",
+  "creator": "rubberduck",
+  "url": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "100-CC0-wood-metal-SFX.zip"
+  ],
+  "sha256": {
+   "100-CC0-wood-metal-SFX.zip": "be6eba63b03409ac0c77787a956b1503a7c186403d04aef9725c52644a4b7878"
+  },
+  "files": [
+   "amb_cabins.ogg",
+   "amb_exterior.ogg",
+   "amb_lifeboat.ogg",
+   "amb_workshop.ogg",
+   "bolt_impact_soft_1.ogg",
+   "bolt_impact_soft_2.ogg",
+   "bolt_mag_in.ogg",
+   "bolt_mag_out.ogg",
+   "bolt_pin.ogg",
+   "breaker_throw.ogg",
+   "captain_shutter.ogg",
+   "captain_slam_1.ogg",
+   "captain_slam_2.ogg",
+   "captain_slam_3.ogg",
+   "case_close.ogg",
+   "case_open.ogg",
+   "door_locked.ogg",
+   "door_slide_close.ogg",
+   "door_slide_open.ogg",
+   "far_clank_1.ogg",
+   "far_clank_2.ogg",
+   "far_clank_3.ogg",
+   "far_clank_4.ogg",
+   "far_pipe_1.ogg",
+   "far_pipe_2.ogg",
+   "far_pipe_3.ogg",
+   "hatch_open.ogg",
+   "item_drop_1.ogg",
+   "item_drop_2.ogg",
+   "item_drop_3.ogg",
+   "item_rotate.ogg",
+   "lift_start.ogg",
+   "matron_clasp.ogg",
+   "matron_needle_1.ogg",
+   "matron_needle_2.ogg",
+   "matron_screen.ogg",
+   "orderly_drop.ogg",
+   "step_grate_1.ogg",
+   "step_grate_2.ogg",
+   "step_grate_3.ogg",
+   "step_grate_4.ogg",
+   "step_grate_5.ogg",
+   "step_metal_1.ogg",
+   "step_metal_2.ogg",
+   "step_metal_3.ogg",
+   "step_metal_4.ogg",
+   "step_metal_5.ogg",
+   "trolley_impact.ogg",
+   "valve_turn.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 49 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "steps",
+  "title": "Different steps on wood, stone, leaves, gravel and mud",
+  "creator": "TinyWorlds",
+  "url": "https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "%5Bkdd%5DDifferentSteps_0.zip"
+  ],
+  "sha256": {
+   "%5Bkdd%5DDifferentSteps_0.zip": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b"
+  },
+  "files": [
+   "porter_boots_1.ogg",
+   "porter_boots_2.ogg",
+   "porter_boots_3.ogg",
+   "step_wet_1.ogg",
+   "step_wet_2.ogg",
+   "step_wet_3.ogg",
+   "step_wet_4.ogg",
+   "step_wet_5.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 8 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "snow",
+  "title": "42 Snow and Gravel Footsteps",
+  "creator": "Corsica_S",
+  "url": "https://opengameart.org/content/42-snow-and-gravel-footsteps",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "corsica_s-walking_in_snow.7z"
+  ],
+  "sha256": {
+   "corsica_s-walking_in_snow.7z": "206306b51f8eeedf82043d6628174ec8ff9b16230dffb5192a5c74688e62abd4"
+  },
+  "files": [
+   "step_carpet_1.ogg",
+   "step_carpet_2.ogg",
+   "step_carpet_3.ogg",
+   "step_carpet_4.ogg",
+   "step_carpet_5.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 5 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "rustle",
+  "title": "20 Rustles of dry leaves",
+  "creator": "qubodup",
+  "url": "https://opengameart.org/content/20-rustles-dry-leaves",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "qubodup-rustle.7z"
+  ],
+  "sha256": {
+   "qubodup-rustle.7z": "c5d7458085e9b208009388b832184bddc0045482f6fa67a1eb6ea09335bb7a43"
+  },
+  "files": [
+   "amb_garden.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 1 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "swishes",
+  "title": "Swishes Sound Pack",
+  "creator": "artisticdude",
+  "url": "https://opengameart.org/content/swishes-sound-pack",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "swishes.zip"
+  ],
+  "sha256": {
+   "swishes.zip": "7980215241b739a787dcf26f660ce510bb237900968789395a86911619795693"
+  },
+  "files": [
+   "blanket_1.ogg",
+   "blanket_2.ogg",
+   "cloth_move_1.ogg",
+   "cloth_move_2.ogg",
+   "cloth_move_3.ogg",
+   "cloth_move_4.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 6 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "rpg_art",
+  "title": "RPG Sound Pack",
+  "creator": "artisticdude",
+  "url": "https://opengameart.org/content/rpg-sound-pack",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "rpg_sound_pack.zip"
+  ],
+  "sha256": {
+   "rpg_sound_pack.zip": "f80754a9c04854e30c9da89d0186540ad097309d98b41387b6e83029e2601421"
+  },
+  "files": [
+   "blanket_1.ogg",
+   "blanket_2.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 2 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "flame",
+  "title": "Catching fire",
+  "creator": "themightyglider",
+  "url": "https://opengameart.org/content/catching-fire",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "flame_0.ogg"
+  ],
+  "sha256": {
+   "flame_0.ogg": "c1eaafba3746374c68c30dc8b7ec895dac0e1e66064522f03340dc9b2da4a2cd"
+  },
+  "files": [
+   "flare_fire_1.ogg",
+   "flare_fire_2.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 2 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "bell",
+  "title": "Bell dings/chimes",
+  "creator": "PWL",
+  "url": "https://opengameart.org/content/bell-dingschimes",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "bell_ding1.wav",
+   "bell_ding2.wav",
+   "bell_ding3.wav",
+   "bell_ding4.wav"
+  ],
+  "sha256": {
+   "bell_ding1.wav": "8ce40f49cd211125303df59db0da4fe911e8b2f34d3847011b15137c6b5850de",
+   "bell_ding2.wav": "e4a764a1e0a6284f5a5ec80caf3d44c76d3ff8db17ddab8b42abb6b143e83529",
+   "bell_ding3.wav": "99b9cdb7b9536c97c6738f1e0762cc40a3e7ef81bc774b0b6e0322aa70c96434",
+   "bell_ding4.wav": "b06e837aa5e5b626eba32ad87264b577164e2eab3b9180a955345d06197b6876"
+  },
+  "files": [
+   "bell_ring.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 1 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "park",
+  "title": "Park ambiences",
+  "creator": "Thimras",
+  "url": "https://opengameart.org/content/park-ambiences",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "park_ambience_birds.wav",
+   "park_ambience_river.wav",
+   "park_ambience_wind.wav"
+  ],
+  "sha256": {
+   "park_ambience_birds.wav": "dc1a5ac34b89cab7f8f261b53a23da7c1c5e3cc895aae4cb6fb4a1a04001b2af",
+   "park_ambience_river.wav": "da0c0c9b1249a83a1611cc116d5737b0864a8db9f45f1ae8dcc079d0f7c0bbbf",
+   "park_ambience_wind.wav": "5c381856745b4706e7eba55eb9271a61a530e90c05df8126adb2db89ecfa6c5a"
+  },
+  "files": [
+   "amb_garden.ogg",
+   "amb_tender.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 2 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "fireplace",
+  "title": "Fireplace Sound loop",
+  "creator": "PagDev",
+  "url": "https://opengameart.org/content/fireplace-sound-loop",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "fire.wav"
+  ],
+  "sha256": {
+   "fire.wav": "85ca0cc60d0c037fff8b185e31ad1fcdbda6ce45eee17c3ee1318d1b8f59e330"
+  },
+  "files": [
+   "flare_burn_loop.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 1 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "interface_kenney",
+  "title": "Interface Sounds",
+  "creator": "Kenney",
+  "url": "https://opengameart.org/content/interface-sounds",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "kenney_interfaceSounds.zip"
+  ],
+  "sha256": {
+   "kenney_interfaceSounds.zip": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+  },
+  "files": [
+   "pa_chime.ogg",
+   "radio_close.ogg",
+   "radio_open.ogg",
+   "ui_deny.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 4 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "source",
+  "id": "scifi_kenney",
+  "title": "Sci-Fi Sounds",
+  "creator": "Kenney",
+  "url": "https://opengameart.org/content/sci-fi-sounds",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloaded": "2026-12-23",
+  "archives": [
+   "sci-fi_sounds.zip"
+  ],
+  "sha256": {
+   "sci-fi_sounds.zip": "119340f351a5098ad814f78719438c0da355a9ce8a4c8a3af6a8d48aa3d49e04"
+  },
+  "files": [
+   "captain_pulse.ogg",
+   "captain_slam_1.ogg",
+   "captain_slam_2.ogg",
+   "captain_slam_3.ogg"
+  ],
+  "changes": "Recordings resampled, trimmed, filtered, pitched and layered by tools/build_sounds.py; used by 4 output files.",
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "step_rubber",
+  "title": "step_rubber",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "step_rubber_1.ogg": "f5d813ff159dea32654f81a0b79ad9354b01ec26d2ec06d990a8f1e266a7e64b",
+   "step_rubber_2.ogg": "cd5f6821c80f4445c1dcdd5d2a6886d2c30a68da1aca98ab8919b5e9d7e3ac87",
+   "step_rubber_3.ogg": "fc8e9d2772294ac3a506f113bab200ab559a7568a6f61f0ebb0cae7895981be3",
+   "step_rubber_4.ogg": "09a832ae5406d3356f65ac0516e92a0f6039e86864d8bd21ea65ce797398762f",
+   "step_rubber_5.ogg": "5b20b54b8010f4d1f1821f5310cbdaa28befa99b89992b3e63d3e512b90743d8"
+  },
+  "files": [
+   "step_rubber_1.ogg",
+   "step_rubber_2.ogg",
+   "step_rubber_3.ogg",
+   "step_rubber_4.ogg",
+   "step_rubber_5.ogg"
+  ],
+  "changes": "Synthesised rubber sole: low thud, tread slip and a small squeak burst.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "step_metal",
+  "title": "step_metal",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "step_metal_1.ogg": "4f4c8ff9f6c6a8dd49d7941fd00bbc17d4f4abf1fff0641d879c560277360921",
+   "step_metal_2.ogg": "e25051c49a1e8793dd373ac5c5d38e4bb0a579348a8ba984cf06ada485f99157",
+   "step_metal_3.ogg": "db0f3ad9aaed264891419340bc9b7037f2adb5dd94671270b30af03dfec1f953",
+   "step_metal_4.ogg": "637e9c32b7cb56fa843737fed77d4d944dbaa193e3c5672770c88084b7777223",
+   "step_metal_5.ogg": "3c6ab7664fc404c9d3932078c70571d2e8170102b05ccbedac27556bf8646ee1"
+  },
+  "files": [
+   "step_metal_1.ogg",
+   "step_metal_2.ogg",
+   "step_metal_3.ogg",
+   "step_metal_4.ogg",
+   "step_metal_5.ogg"
+  ],
+  "changes": "Recorded metal hit (metalwood pack) with a sub thud for body.",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "step_carpet",
+  "title": "step_carpet",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "step_carpet_1.ogg": "fca6e8633c228321b28bf32f83d3af2a6683be98364d0898eefb13b23d8ed676",
+   "step_carpet_2.ogg": "0fbb006d5d958c847f86c2d90d71b2d28297b516116ac6b0371b374bd14c1c64",
+   "step_carpet_3.ogg": "fb5d607c1854dd03f0fb5e2af9d4c9821515cc65afec23f82ec99e402d3050ac",
+   "step_carpet_4.ogg": "bb1543188e1a7b8003e41f2906581a06bed545f76021150db0510ce2a2d7443c",
+   "step_carpet_5.ogg": "69f8a028e746f78d917f5e952834944cae79bf4012bc8b27c45f96fcabaf8ecd"
+  },
+  "files": [
+   "step_carpet_1.ogg",
+   "step_carpet_2.ogg",
+   "step_carpet_3.ogg",
+   "step_carpet_4.ogg",
+   "step_carpet_5.ogg"
+  ],
+  "changes": "Soft pile tread: filtered noise, a heel thud and a low-passed recorded walk on snow-covered gravel (snow pack).",
+  "sources": [
+   "snow"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "step_tile",
+  "title": "step_tile",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "step_tile_1.ogg": "d2e0577de0ec2e93bc79c9514158d8822e0b333216bfcf3c6aba5b133f6ca105",
+   "step_tile_2.ogg": "ff3ab2bea8d62f1e07811748593e61911c94149323acd8fb7d3889640aa5aed6",
+   "step_tile_3.ogg": "a152470ca884fdd5059719bfbb1638d5ad6ee766fae5679bdc7d216c86876c82",
+   "step_tile_4.ogg": "0d6438b5e4faa968aa86411664cbb8f2d52bcd52f6059a53b90ae887e519a931",
+   "step_tile_5.ogg": "164133ab0d85e7e69295e92671197cb58d090a6e1092e637fe807991ce873876"
+  },
+  "files": [
+   "step_tile_1.ogg",
+   "step_tile_2.ogg",
+   "step_tile_3.ogg",
+   "step_tile_4.ogg",
+   "step_tile_5.ogg"
+  ],
+  "changes": "Hard-shoe tile clack: two resonant tones and a click.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "step_grate",
+  "title": "step_grate",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "step_grate_1.ogg": "6095feb4cd1ec459dc1b2c8bb6c4f14cd35f5f920dfaa1c0b3e3d327ba82ca85",
+   "step_grate_2.ogg": "45193d1ec6047881fa197a5cdfcf03a8ed08922c0bd88248ef6f1851deecd5dd",
+   "step_grate_3.ogg": "f1c876dbc1d22f18d814900982448e0b66ca24a60263140b4ca801161071a652",
+   "step_grate_4.ogg": "1a1918fe42313a7269acd21226ae7049168cec95a071f4dfec8385a378e43979",
+   "step_grate_5.ogg": "67e4e927e7afb9135697f6ab4526b9aa394c04f254cc07b28102ad3526dde17e"
+  },
+  "files": [
+   "step_grate_1.ogg",
+   "step_grate_2.ogg",
+   "step_grate_3.ogg",
+   "step_grate_4.ogg",
+   "step_grate_5.ogg"
+  ],
+  "changes": "Recorded thin metal sheet (metalwood) with a sharp high click; reads as a grating ring.",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "step_wet",
+  "title": "step_wet",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "step_wet_1.ogg": "3699a0846d8c1c4b92a0205529d66a6b53f53d7ff5bfa86c5c9ef7a3a8d26d36",
+   "step_wet_2.ogg": "2eb81054c9202fa45d94d70055a19a9072aebd36d0b50faf588cc511758b75b4",
+   "step_wet_3.ogg": "329919a39bb42c0ede6837328f039bb48a69ba8992f7f80ae45139d5cbc104e3",
+   "step_wet_4.ogg": "dd0c064598bda14b91e887d06ad51cfd0eb5f2fbfddee660021dbad530ba505d",
+   "step_wet_5.ogg": "25badd754580cb72fd8447ca12528cb6fac5927c2f3c28b9ff0cd372e0eec37c"
+  },
+  "files": [
+   "step_wet_1.ogg",
+   "step_wet_2.ogg",
+   "step_wet_3.ogg",
+   "step_wet_4.ogg",
+   "step_wet_5.ogg"
+  ],
+  "changes": "Recorded mud step (steps pack) with a small bubble splash from the water pack.",
+  "sources": [
+   "steps",
+   "water40"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "land",
+  "title": "land",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "land.ogg": "5747568cf76e6602180229f5d7240fc822063f717b49d9cb7a08af884a36aa00"
+  },
+  "files": [
+   "land.ogg"
+  ],
+  "changes": "Heavy two-step landing: sub thud, a recorded wooden fall (breaking pack) and a short dust burst.",
+  "sources": [
+   "breaking"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "cloth_move",
+  "title": "cloth_move",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "cloth_move_1.ogg": "6615a7179395e345f4013d0f20e559052e45dc99c4a9536c43e08a1d14637b1f",
+   "cloth_move_2.ogg": "9ec81a150880b81418202dececdec0c88a520d3f98aecf34bf58b1de229b209d",
+   "cloth_move_3.ogg": "251b3bbeb3e829c9dd5c317f097fc90565bd651fbc9bb93770c84592546598bb",
+   "cloth_move_4.ogg": "9cbb1beaa71381061275a53e18b77614865cf81e195127efaf32cc3b18db3f94"
+  },
+  "files": [
+   "cloth_move_1.ogg",
+   "cloth_move_2.ogg",
+   "cloth_move_3.ogg",
+   "cloth_move_4.ogg"
+  ],
+  "changes": "Recorded cloth rub (rpg_kenney cloth1-4) with a light swish layer from the swishes pack.",
+  "sources": [
+   "rpg_kenney",
+   "swishes"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "bolt_fire",
+  "title": "bolt_fire",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "bolt_fire_1.ogg": "9d53ef87372bdf96addb72dfdccc6f1b57455796af4b6c4ca4b4dc0d0326fc53",
+   "bolt_fire_2.ogg": "93c3202dda4fb6c91332d8b8e158494dfe8407235c8d2694a6a67a6f15ab54a4",
+   "bolt_fire_3.ogg": "225f8753a6eb7e67180d51b57e9e6ee4f72b144ef514a0389844089a1aa396e4"
+  },
+  "files": [
+   "bolt_fire_1.ogg",
+   "bolt_fire_2.ogg",
+   "bolt_fire_3.ogg"
+  ],
+  "changes": "Heavy pneumatic slam: recorded slam and spring twang with a sub thud and a hiss tail.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "bolt_impact_metal",
+  "title": "bolt_impact_metal",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "bolt_impact_metal_1.ogg": "beff6157f132d2101d3894f86c1dae328d2801d69fa92b305c63d7522e96421e",
+   "bolt_impact_metal_2.ogg": "5c5aab876aa9d9455474d23bdce4a24d5d9bd89d11e71beeaf6d13aa1125dc51",
+   "bolt_impact_metal_3.ogg": "8a53ff8226f88f4bea7691c18f6bf5933b4c1de2972d2ec44508af397b8e98a0"
+  },
+  "files": [
+   "bolt_impact_metal_1.ogg",
+   "bolt_impact_metal_2.ogg",
+   "bolt_impact_metal_3.ogg"
+  ],
+  "changes": "Recorded metal impact (sfx100 metal set) plus a short ring.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "bolt_impact_soft",
+  "title": "bolt_impact_soft",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "bolt_impact_soft_1.ogg": "3bbb0d784e6bfaa67d6e4a92ea62ac2e6f6210ad06ea9411a9ff929b2442b6ee",
+   "bolt_impact_soft_2.ogg": "f4f025fc6d752a93aceb266f73d06837ee4b20342e3fa3b4383d1cf0c79b69bc"
+  },
+  "files": [
+   "bolt_impact_soft_1.ogg",
+   "bolt_impact_soft_2.ogg"
+  ],
+  "changes": "Recorded wood hit with a low body thud.",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "bolt_pin",
+  "title": "bolt_pin",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "bolt_pin.ogg": "fff3314102fd496ff620e0d6392b3471a0820c6c69bd7ec0cf7326ccf205433b"
+  },
+  "files": [
+   "bolt_pin.ogg"
+  ],
+  "changes": "Locking head clack (recorded slam and click) with a strained motor groan (pitched saw) under it.",
+  "sources": [
+   "loops30",
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "bolt_dry",
+  "title": "bolt_dry",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "bolt_dry.ogg": "9e071a4ee34f4611018ffc447bf2e48568a61e223a0034f14420ea7e12fd1f52"
+  },
+  "files": [
+   "bolt_dry.ogg"
+  ],
+  "changes": "Dry fire: recorded UI switch with a metal click.",
+  "sources": [
+   "sfx100",
+   "ui_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "bolt_mag_out",
+  "title": "bolt_mag_out",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "bolt_mag_out.ogg": "3e1ac4341e4bb3b50e60e94605fd5faa3073ccba3ff4fe0ed5f5cf951ef0ba5f"
+  },
+  "files": [
+   "bolt_mag_out.ogg"
+  ],
+  "changes": "Magazine release: recorded hatch opening and a short metal drop.",
+  "sources": [
+   "metalwood",
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "bolt_mag_in",
+  "title": "bolt_mag_in",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "bolt_mag_in.ogg": "d5e1d0d93a61d7ffa2ea23cabfcd6796bc439e8107a54a03fffa28653ebaa0de"
+  },
+  "files": [
+   "bolt_mag_in.ogg"
+  ],
+  "changes": "Magazine seat: recorded metal close and a spring snap.",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "bolt_rack",
+  "title": "bolt_rack",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "bolt_rack.ogg": "b4315162f0ce4497ad1604d7c5fa306c023f8743088cac5a511b428c04015d7e"
+  },
+  "files": [
+   "bolt_rack.ogg"
+  ],
+  "changes": "Charging rack: a run of recorded spring ticks.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "spool_reel",
+  "title": "spool_reel",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "spool_reel.ogg": "b1e025861878b7f9852d933c9329e4bcef8e5221a6995800995570ce6f9c8aa2"
+  },
+  "files": [
+   "spool_reel.ogg"
+  ],
+  "changes": "Return spool: a fast ratchet train slowing down over the length of the reel, over a motor hum.",
+  "sources": [
+   "loops30"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "flare_fire",
+  "title": "flare_fire",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "flare_fire_1.ogg": "51da40ffd125b8c970caabdbbb06e5553f08ea46417001076071ce49414ba382",
+   "flare_fire_2.ogg": "b5b7acabca80b5e598d43ad6b6c9bdf6c26df255497aa767dc61681cc26edc76"
+  },
+  "files": [
+   "flare_fire_1.ogg",
+   "flare_fire_2.ogg"
+  ],
+  "changes": "Flare pistol pop (synth thud) with a recorded spell-fire whoosh.",
+  "sources": [
+   "flame",
+   "rpg80"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "flare_burn_loop",
+  "title": "flare_burn_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "flare_burn_loop.ogg": "8aa70a2a20df3b9d16ab273e9236c1d3de4226fb9c65ba775f0769009fdb799e"
+  },
+  "files": [
+   "flare_burn_loop.ogg"
+  ],
+  "changes": "Seamless loop from a recorded fireplace (fire pack) band-limited to the burn roar.",
+  "sources": [
+   "fireplace"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "flare_land",
+  "title": "flare_land",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "flare_land.ogg": "85978a2133c33abbe9a3e5f7677f53b1d4738570cbb9060b073de74fa2072a41"
+  },
+  "files": [
+   "flare_land.ogg"
+  ],
+  "changes": "Spent flare landing: recorded metal knock and a short hiss.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "flare_open",
+  "title": "flare_open",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "flare_open.ogg": "8741156f5fa742af0596d19992d99383704e8569e09c787ec569208b560abe58"
+  },
+  "files": [
+   "flare_open.ogg"
+  ],
+  "changes": "Long-burn sleeve opens: recorded metal open and a switch.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "flare_load",
+  "title": "flare_load",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "flare_load.ogg": "786cc92a478210b4703050df2eff632dc4c8153aa1953e5a30542ea2fdfd2605"
+  },
+  "files": [
+   "flare_load.ogg"
+  ],
+  "changes": "Flare seated in the barrel: recorded metal close and a click.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "flare_dry",
+  "title": "flare_dry",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "flare_dry.ogg": "fae94874b43c90085d89162cf8a9e9ed525e46df8f932c16f07a760f04b85642"
+  },
+  "files": [
+   "flare_dry.ogg"
+  ],
+  "changes": "Flare misfire: switch click and a short low ignition hum.",
+  "sources": [
+   "ui_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "cutter_start",
+  "title": "cutter_start",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "cutter_start.ogg": "15483a57ce9ff810385d2fe71a9842adcfe557bcf801915e6fca3da6812d3527"
+  },
+  "files": [
+   "cutter_start.ogg"
+  ],
+  "changes": "Cutter spin-up: rising sweep over a recorded machine hum.",
+  "sources": [
+   "loops30"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "cutter_loop",
+  "title": "cutter_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "cutter_loop.ogg": "32e61ddde523dd1a2de5f8656f89fe179be353385bd88edc15240b7cc682e30c"
+  },
+  "files": [
+   "cutter_loop.ogg"
+  ],
+  "changes": "Seamless loop of a recorded saw (loops30) at steady speed.",
+  "sources": [
+   "loops30"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "cutter_cut_loop",
+  "title": "cutter_cut_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "cutter_cut_loop.ogg": "efab1a8ebde036a32cb9ed7d86ac4568786b9921c951538aac0c2117350304ee"
+  },
+  "files": [
+   "cutter_cut_loop.ogg"
+  ],
+  "changes": "Seamless arc-on-metal loop: recorded saw plus a crackle of sparse band-limited impulses.",
+  "sources": [
+   "loops30"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "cutter_stop",
+  "title": "cutter_stop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "cutter_stop.ogg": "5763ec3406d979e37a00ca795488e95f4e8b476509c055ef8cca332698af9091"
+  },
+  "files": [
+   "cutter_stop.ogg"
+  ],
+  "changes": "Cutter spin-down: recorded saw slowed to nothing, then a clunk.",
+  "sources": [
+   "loops30"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "cutter_empty",
+  "title": "cutter_empty",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "cutter_empty.ogg": "30cec5a4e0ead5145e94840266ab4fb535ea213644d3f218ce048cf023d19562"
+  },
+  "files": [
+   "cutter_empty.ogg"
+  ],
+  "changes": "Cell empty: falling sweep and a deny click.",
+  "sources": [
+   "ui_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "bypass_connect",
+  "title": "bypass_connect",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "bypass_connect.ogg": "5a26ac616eaec24a5b97c254786c18b309640ac58b63c6f06b40394e1e92ccba"
+  },
+  "files": [
+   "bypass_connect.ogg"
+  ],
+  "changes": "Bypass module seated: recorded switch, a relay click and a low thump.",
+  "sources": [
+   "ui_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "equip",
+  "title": "equip",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "equip_1.ogg": "d4e72f501cc7518e139f4b1f812117577dc200ad7a863fbdf44306de5cd2205e",
+   "equip_2.ogg": "d49432797fc90b2702af2b792cb583215cb418d4089a87f615868373a3f5efe9",
+   "equip_3.ogg": "e1b5decb396da6441f9e5b71056f587012272fc27c926abdfe601ef7f7106e2b"
+  },
+  "files": [
+   "equip_1.ogg",
+   "equip_2.ogg",
+   "equip_3.ogg"
+  ],
+  "changes": "Equipment clipped on: a recorded tool knock with a metal click.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "mod_fit",
+  "title": "mod_fit",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "mod_fit.ogg": "9bae45359a5bc74ddb2961e11f2683c9b4c34633e8de807dc433f389ee494535"
+  },
+  "files": [
+   "mod_fit.ogg"
+  ],
+  "changes": "Mod seated: recorded lock click and a small snap.",
+  "sources": [
+   "rpg80"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "mod_remove",
+  "title": "mod_remove",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "mod_remove.ogg": "a4b012a632f8973d7e8ef7bdb5d90c5f7320602a8aa2bc9fe20ec7e1dc51b60c"
+  },
+  "files": [
+   "mod_remove.ogg"
+  ],
+  "changes": "Mod removed: recorded lock release and a spring.",
+  "sources": [
+   "rpg80",
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "case_open",
+  "title": "case_open",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "case_open.ogg": "3ccfb4d02b75b7ff2678a48c51c3b45fe79152ae14833630ac01998348eea278"
+  },
+  "files": [
+   "case_open.ogg"
+  ],
+  "changes": "Aluminium case: recorded latch release then the lid.",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "case_close",
+  "title": "case_close",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "case_close.ogg": "59dcfa44197155546be281f90aa650d79d53ab6a6070beb41180e56aaa3d7f8d"
+  },
+  "files": [
+   "case_close.ogg"
+  ],
+  "changes": "Case lid closed: recorded metal close and wood close.",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "case_latch",
+  "title": "case_latch",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "case_latch.ogg": "c91f9cc07a80ed00bd1c1431f18992ae3d952ca697c09052fff7df467e028f6a"
+  },
+  "files": [
+   "case_latch.ogg"
+  ],
+  "changes": "Case latch snapped home: recorded key click.",
+  "sources": [
+   "rpg_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "item_pick",
+  "title": "item_pick",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "item_pick_1.ogg": "7d09b2c4c254b35acc27ad134691ca27b97952ec9ca4aa976ac0383284ba9bf6",
+   "item_pick_2.ogg": "0f07f1ac6e8255c1ea63aa1f3164123b0cdecb16cf14dbecebb48cb5bfbda7cc",
+   "item_pick_3.ogg": "814b433e27d572d5886b5bd97d5848fcb4290b1fcdb85c9d35551a156c3462a0"
+  },
+  "files": [
+   "item_pick_1.ogg",
+   "item_pick_2.ogg",
+   "item_pick_3.ogg"
+  ],
+  "changes": "Item lifted from the tray: recorded wooden item knock and cloth.",
+  "sources": [
+   "rpg_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "item_drop",
+  "title": "item_drop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "item_drop_1.ogg": "d7990945121ab39bf7e99fdc2aa7a3c747d7144680514cac6ffc3142b7d05179",
+   "item_drop_2.ogg": "1fc6fd3f461172f45e2c477182e72544014aaa2ff3835ccca30b4479ec55725f",
+   "item_drop_3.ogg": "4d03f18bddcae3a048d11897ee1957abcb6c2d3c989cd28acf7ace12db085eb5"
+  },
+  "files": [
+   "item_drop_1.ogg",
+   "item_drop_2.ogg",
+   "item_drop_3.ogg"
+  ],
+  "changes": "Item dropped in the tray: recorded metal and wood falls.",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "item_rotate",
+  "title": "item_rotate",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "item_rotate.ogg": "7688d662ae004245dfd4c77db6c7c03c7ea4995770a6a8c665b87d3e4a528356"
+  },
+  "files": [
+   "item_rotate.ogg"
+  ],
+  "changes": "Item turned in the tray: recorded tool scrape.",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "ui_tick",
+  "title": "ui_tick",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "ui_tick.ogg": "5d6b138747b8c2f691062a1f6bd720e619edf33d5502e3bbd371d033e3e5c749"
+  },
+  "files": [
+   "ui_tick.ogg"
+  ],
+  "changes": "Interface tick: recorded UI click.",
+  "sources": [
+   "ui_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "ui_tab",
+  "title": "ui_tab",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "ui_tab.ogg": "b1dae1af895e58c706dde97860865575a904998ab6ef400ea134ff9ab02c6daa"
+  },
+  "files": [
+   "ui_tab.ogg"
+  ],
+  "changes": "Tab change: recorded rollover with a light click.",
+  "sources": [
+   "ui_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "ui_deny",
+  "title": "ui_deny",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "ui_deny.ogg": "176c77252d02d10d8761f87419f648c7e6ff9c5ba8462e6f9ebc6d74d8e5e706"
+  },
+  "files": [
+   "ui_deny.ogg"
+  ],
+  "changes": "Denied action: recorded interface error tone with a falling buzz.",
+  "sources": [
+   "interface_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "medkit_use",
+  "title": "medkit_use",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "medkit_use.ogg": "1a63ea8f3855e1e5d1d7ed6fd23d2f1e1a1c5388426c7cf958c9e659435eacb3"
+  },
+  "files": [
+   "medkit_use.ogg"
+  ],
+  "changes": "Medkit opened and applied: velcro burst, recorded paper, a small snap.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "tag_tear",
+  "title": "tag_tear",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "tag_tear.ogg": "fcd9f90cb44719c210120d8d24df2ef0926ef7ddf27e78c6ef93c3a436a36dc1"
+  },
+  "files": [
+   "tag_tear.ogg"
+  ],
+  "changes": "Luggage tag torn off: recorded paper and a fast high tear burst.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "tag_attach",
+  "title": "tag_attach",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "tag_attach.ogg": "037b42c865a881566b5b08c12c0713ceb12daf9d2a7d188e0e4d17e4d0458203"
+  },
+  "files": [
+   "tag_attach.ogg"
+  ],
+  "changes": "Tag clipped on: recorded paper and a click.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "paper",
+  "title": "paper",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "paper_1.ogg": "c3541f180fb760a6de2c89a92fecfd8bebca95031df4f2cedcd7e59652d3c68b",
+   "paper_2.ogg": "d92d67f69fe7ac24f7a0f59899584d9e7059576f391da81bbe7f018fe1468dd6",
+   "paper_3.ogg": "5e9e1096480680fbf604d1402d704b0edd0a2e539f8609cb0e94386048252d21"
+  },
+  "files": [
+   "paper_1.ogg",
+   "paper_2.ogg",
+   "paper_3.ogg"
+  ],
+  "changes": "Paper handled: recorded paper rustles.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "pickup",
+  "title": "pickup",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "pickup_1.ogg": "be7d32a1822599cfd1925e6820c89660ad642d87aa82cddeb75f406036382f30",
+   "pickup_2.ogg": "053a233cef782093f984642c0004ec0ee5f696b0e7cac55ba24332205a43e392",
+   "pickup_3.ogg": "70c98e50e52a08ee83ca4a971f30838f15ffa11167e8be34717f36cec9ec32a4"
+  },
+  "files": [
+   "pickup_1.ogg",
+   "pickup_2.ogg",
+   "pickup_3.ogg"
+  ],
+  "changes": "Pickup chime-free grab: recorded coin and small item sounds.",
+  "sources": [
+   "rpg80"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "carousel_loop",
+  "title": "carousel_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "carousel_loop.ogg": "9b1fcd43052bc880bf86eaca6619a287646c3d739f79a6d30058e906c211e09b"
+  },
+  "files": [
+   "carousel_loop.ogg"
+  ],
+  "changes": "Signature loop: rubber-plate rumble with a wheel catch every 4 s, seamless over 16 s.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "carousel_seam",
+  "title": "carousel_seam",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "carousel_seam_1.ogg": "40a019ebcd2999ef275533ec72821718a9932633471d7cb7277cd751252fc809",
+   "carousel_seam_2.ogg": "e5408b447392fe947e9636825329333accd4a07bcd6494b440184273b8985b9d",
+   "carousel_seam_3.ogg": "6d04bf3dde0f452f03f58922a0eab8a5e2b4ff4af264ff94aa10c34ae6620481"
+  },
+  "files": [
+   "carousel_seam_1.ogg",
+   "carousel_seam_2.ogg",
+   "carousel_seam_3.ogg"
+  ],
+  "changes": "One wheel catching a seam: thud, rubber click and a ringing plate.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "carousel_stop",
+  "title": "carousel_stop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "carousel_stop.ogg": "84653150c764ff6adac9f2eb65432e918a2d7ec3bb93a19efff4a3478eb65ec2"
+  },
+  "files": [
+   "carousel_stop.ogg"
+  ],
+  "changes": "Carousel slows: rumble decays and a last catch.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "carousel_start",
+  "title": "carousel_start",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "carousel_start.ogg": "3218c8eef69508e0f749d18fedf391518dbe4d0d852bf57fc0bf068fbca3a83a"
+  },
+  "files": [
+   "carousel_start.ogg"
+  ],
+  "changes": "Carousel starts: rumble swells in, first catch near the end.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "lever_throw",
+  "title": "lever_throw",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "lever_throw_1.ogg": "4d41bd5e563c57c15ce8a892aac8183ef17a072526bdbaea453c58863d5b20f7",
+   "lever_throw_2.ogg": "67f05f642502019e3b8e71739021de552567069c120227c3a57ae66f43e1e4b7"
+  },
+  "files": [
+   "lever_throw_1.ogg",
+   "lever_throw_2.ogg"
+  ],
+  "changes": "Lever pulled: recorded switch and metal slam.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "lever_return",
+  "title": "lever_return",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "lever_return.ogg": "d96efaba855aa843ed2fe21ceb4721e7da86070c4867c59e14dd72d485c8032b"
+  },
+  "files": [
+   "lever_return.ogg"
+  ],
+  "changes": "Spring return: recorded spring run and a seat click.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "trolley_roll_loop",
+  "title": "trolley_roll_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "trolley_roll_loop.ogg": "3ba67b21d69bee6c9085f9d109944904ff292a8d602c955d0356d9c24aca0e56"
+  },
+  "files": [
+   "trolley_roll_loop.ogg"
+  ],
+  "changes": "Seamless trolley roll: rail-joint clicks every 0.4 s over 3.2 s of band-limited wheel noise.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "trolley_impact",
+  "title": "trolley_impact",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "trolley_impact.ogg": "66ef7edd7072be01c16ea56224882785a2e24cddfcdd8f7a01ef1ef47d54099b"
+  },
+  "files": [
+   "trolley_impact.ogg"
+  ],
+  "changes": "Trolley hits the buffer: recorded slam and a falling metal drop.",
+  "sources": [
+   "metalwood",
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "cable_release",
+  "title": "cable_release",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "cable_release.ogg": "a3bbf2604cd9277cae815a6f2129b60da124a4ba06c2fa0952f55b2db44d89dc"
+  },
+  "files": [
+   "cable_release.ogg"
+  ],
+  "changes": "Cable released: recorded spring whip and a snap.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "dynamo_crank_loop",
+  "title": "dynamo_crank_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "dynamo_crank_loop.ogg": "41eb2c6bcb98413e7b29cef934047abaaf64d282be1e0490ca046bf3bbf632be"
+  },
+  "files": [
+   "dynamo_crank_loop.ogg"
+  ],
+  "changes": "Hand-crank dynamo loop: ratchet clicks at 2 per second over a 120 Hz whine, seamless over 4 s.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "flap_tick",
+  "title": "flap_tick",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "flap_tick_1.ogg": "d99fc8ab76f493950f48c2fa6aea3a3f266b7e19fe3e68fa4edcb2f62b716b7a",
+   "flap_tick_2.ogg": "98fa9b47559d88f2851555b0cd45dbf158385e61a5a6245e62de04897841c668",
+   "flap_tick_3.ogg": "bf4b8f9ff4fdb9418760beef0e0b83385b7071c07496353743bf9b755c98c543",
+   "flap_tick_4.ogg": "fed8718a4affae6647cd17f2c11b091a98648b18996c7fc23c85ce46b74ba9d6",
+   "flap_tick_5.ogg": "6a69ecfa0c1314f3d261f4c3b0eee9ed3b5d6460fc1df75b636e6e7f36d23284",
+   "flap_tick_6.ogg": "808110efa8c52039a31f5059420678eafb97a710b2ec4b5c19190f1be24b49fa"
+  },
+  "files": [
+   "flap_tick_1.ogg",
+   "flap_tick_2.ogg",
+   "flap_tick_3.ogg",
+   "flap_tick_4.ogg",
+   "flap_tick_5.ogg",
+   "flap_tick_6.ogg"
+  ],
+  "changes": "Single split-flap tile: plastic click with a light slap; six pitch and grain variants.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "flap_run_loop",
+  "title": "flap_run_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "flap_run_loop.ogg": "371aa497c25b76d40969a7fbcda6c28e57b9dca58450203b890cc644e095158a"
+  },
+  "files": [
+   "flap_run_loop.ogg"
+  ],
+  "changes": "Seamless board turning: 24 flap ticks per 2 s loop drawn from the six tile variants.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "flap_storm",
+  "title": "flap_storm",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "flap_storm.ogg": "312ca88367c2127b7370491fa6a067020fc99949b3dc50e9b78b3cafae5b2e4c"
+  },
+  "files": [
+   "flap_storm.ogg"
+  ],
+  "changes": "Thousands of tiles: dense ticks at 80 per second for 3 s, slowing to 8 per second over 4 s, then a settle.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "flap_settle",
+  "title": "flap_settle",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "flap_settle.ogg": "b357f2ffd79efb06d7be366501cfb2359fd90cf5d98eb6b7ae0d46f61ae90897"
+  },
+  "files": [
+   "flap_settle.ogg"
+  ],
+  "changes": "Last tile settles: a firm clack with a resonant ring and a low thud.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "door_slide_open",
+  "title": "door_slide_open",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "door_slide_open.ogg": "0583eacd716433494b3dfa55d10b8b1bd32d788a09f59a9a9d203ec82edf104d"
+  },
+  "files": [
+   "door_slide_open.ogg"
+  ],
+  "changes": "Sliding door opening: recorded metal open, pitched slightly down.",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "door_slide_close",
+  "title": "door_slide_close",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "door_slide_close.ogg": "fd83a278755bbac9be0de2c8dadf03666cdca6259da805e39cca4004c373cd4f"
+  },
+  "files": [
+   "door_slide_close.ogg"
+  ],
+  "changes": "Sliding door closing: recorded metal close and a soft seat thud.",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "door_hinge_open",
+  "title": "door_hinge_open",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "door_hinge_open.ogg": "0d43d37d0c5a286ced24d4527b9fd97285d90fe797d29ee6b173b90c98b45f30"
+  },
+  "files": [
+   "door_hinge_open.ogg"
+  ],
+  "changes": "Hinged door creak: recorded door with a slow open.",
+  "sources": [
+   "rpg_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "door_hinge_close",
+  "title": "door_hinge_close",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "door_hinge_close.ogg": "05b6c8d6b3ba9d37b14de2dad645b838ec4084bb85bf2542b59613b15fc38b11"
+  },
+  "files": [
+   "door_hinge_close.ogg"
+  ],
+  "changes": "Hinged door shut: recorded door close and a frame knock.",
+  "sources": [
+   "rpg_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "door_locked",
+  "title": "door_locked",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "door_locked.ogg": "83db27aa253b19ae0f08f4295ed0acb6f10005fed9566e5b1363846a4306af7d"
+  },
+  "files": [
+   "door_locked.ogg"
+  ],
+  "changes": "Locked door: recorded lock rattle and a metal knock.",
+  "sources": [
+   "metalwood",
+   "rpg80"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "door_pressure_open",
+  "title": "door_pressure_open",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "door_pressure_open.ogg": "74f87cda245efd72dbff5d5ce702922fe9e2636ceb3fc7fedf0ab2c065563d95"
+  },
+  "files": [
+   "door_pressure_open.ogg"
+  ],
+  "changes": "Pressure door bleeds air as it opens: filtered hiss rising then a seal thump.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "door_pressure_close",
+  "title": "door_pressure_close",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "door_pressure_close.ogg": "48e4d9e42e4ccbd2e2dad7e0b9fdcc5973036398aad7369705086c8aa2431e33"
+  },
+  "files": [
+   "door_pressure_close.ogg"
+  ],
+  "changes": "Pressure door seals: a short hiss decaying into a clunk.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "wheel_turn",
+  "title": "wheel_turn",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "wheel_turn.ogg": "a1d2433263dd469c19fd60fd6647fb669a332013e48e67fdc07256b94cd61231"
+  },
+  "files": [
+   "wheel_turn.ogg"
+  ],
+  "changes": "Hand wheel turned: recorded metal scrape with a ratchet.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "lift_loop",
+  "title": "lift_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "lift_loop.ogg": "28e4508a7d6c1d4b76afe555120b9e2edc6ab11f2ae8cfa4aaed4dca33eae748"
+  },
+  "files": [
+   "lift_loop.ogg"
+  ],
+  "changes": "Lift cab hum: recorded machine loop with a cable drone, seamless over 2.4 s.",
+  "sources": [
+   "loops30"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "lift_start",
+  "title": "lift_start",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "lift_start.ogg": "564a30027058a415d1e46b98b4bfb5e43794b4fa6371635b989568c9ca2f48fd"
+  },
+  "files": [
+   "lift_start.ogg"
+  ],
+  "changes": "Lift starts: rising motor whine, a spring twang and a thud.",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "lift_stop",
+  "title": "lift_stop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "lift_stop.ogg": "a562468dba136fc685281f65d94d53f0c09a5dd6dea66302231023d6e1f93db0"
+  },
+  "files": [
+   "lift_stop.ogg"
+  ],
+  "changes": "Lift stops: a clunk of brake engagement and a sub thud.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "hatch_open",
+  "title": "hatch_open",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "hatch_open.ogg": "82706763ff526dcfcf6f8e469895011617803f668db294a77710add560bde674"
+  },
+  "files": [
+   "hatch_open.ogg"
+  ],
+  "changes": "Hatch opens: recorded metal open pitched down, plus a clank.",
+  "sources": [
+   "metalwood",
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "relay_click",
+  "title": "relay_click",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "relay_click_1.ogg": "0c365ff40cfac98f9cb94e9be454249e18538ed4ee85bc9b34175b2867ceaa58",
+   "relay_click_2.ogg": "2d041bd6d07cf11223cc94e9a3ff3b3a56b7defbbfd49ec2901d08130a05ba7d",
+   "relay_click_3.ogg": "f6101ea97f3da8965f155946c7b6df3276415fc365c314c1aa344746f8ff159c",
+   "relay_click_4.ogg": "31bbb8d6e19e7b198fb6a0ce9bcb8a87323a6f92c8840659b013437dfb0bdb9d"
+  },
+  "files": [
+   "relay_click_1.ogg",
+   "relay_click_2.ogg",
+   "relay_click_3.ogg",
+   "relay_click_4.ogg"
+  ],
+  "changes": "Relay pull-in: a sharp contact click, a second bounce click and a faint coil ring.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "breaker_throw",
+  "title": "breaker_throw",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "breaker_throw.ogg": "106e4a97f3d6291413e6a98be8f6a20f8e01fb1eb5186b940e6147e98bc16a2c"
+  },
+  "files": [
+   "breaker_throw.ogg"
+  ],
+  "changes": "Breaker thrown: metal slam, spring, relay contact and a short buzz.",
+  "sources": [
+   "metalwood",
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "fuse_insert",
+  "title": "fuse_insert",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "fuse_insert.ogg": "be65fbd233f062a9b05fa540a5dededf9a5ba53bfa2d81e6ad8374c23d67f6d9"
+  },
+  "files": [
+   "fuse_insert.ogg"
+  ],
+  "changes": "Fuse pushed home: small metal tap and a contact click.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "porter_rail_loop",
+  "title": "porter_rail_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "porter_rail_loop.ogg": "197d67025451a1ee84de3405c1f851f1b472fe49568a450dbf51bf3cb54815ca"
+  },
+  "files": [
+   "porter_rail_loop.ogg"
+  ],
+  "changes": "Porter on its rail: filtered roller noise amplitude-modulated at wheel rate plus a 90 Hz drive hum, seamless over 4 s.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "porter_rail_squeal",
+  "title": "porter_rail_squeal",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "porter_rail_squeal_1.ogg": "3b038a994ba2ab443e08008c69f31351c6712823ce779bf32de2c1c26ef14648",
+   "porter_rail_squeal_2.ogg": "32c5a52baee4ace2374fd48b568f67fe159fa988b495f3f0eaaf675499c5cad8",
+   "porter_rail_squeal_3.ogg": "1d8c8c0d94b3aaeed556b32ac7f141b1de6763115955c134fd06b821dcca5261"
+  },
+  "files": [
+   "porter_rail_squeal_1.ogg",
+   "porter_rail_squeal_2.ogg",
+   "porter_rail_squeal_3.ogg"
+  ],
+  "changes": "Wheel squeal on the rail: a rising tone with vibrato over band-limited noise.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "porter_click",
+  "title": "porter_click",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "porter_click.ogg": "0ae726bda17d075f555dcdfb78a05288845b720f227e84e694e47715205957f3"
+  },
+  "files": [
+   "porter_click.ogg"
+  ],
+  "changes": "Single clamp telegraph click: sharp switch-like transient with a metal tick.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "porter_clamp",
+  "title": "porter_clamp",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "porter_clamp_1.ogg": "4eea992f5bdc06da902510a948c3c2d11d330d59bb581ce1afae73253823d9ff",
+   "porter_clamp_2.ogg": "cd0f2d2d3e0ca7369459b909066e8c557c6d82e05605384b7d05371b5879cdab"
+  },
+  "files": [
+   "porter_clamp_1.ogg",
+   "porter_clamp_2.ogg"
+  ],
+  "changes": "Clamp closing: a ratchet train and a metal slam.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "porter_servo",
+  "title": "porter_servo",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "porter_servo_1.ogg": "fc7f048dc8c75f440b88fa512e6ce75add8db9e4b602e624c087f9d20a2e1ff7",
+   "porter_servo_2.ogg": "aafb044767b4a6754a2f496787daa75dbb6b9007d70b7f8f7349828d1efa9ff4",
+   "porter_servo_3.ogg": "d81d31158fd9a0b62363597895e4cdd97018c2a38c13e74fadc417935330394c",
+   "porter_servo_4.ogg": "35e11a22b0c61ce5d022684de73c87520c5559891567d1e5039cbe62502e51a2"
+  },
+  "files": [
+   "porter_servo_1.ogg",
+   "porter_servo_2.ogg",
+   "porter_servo_3.ogg",
+   "porter_servo_4.ogg"
+  ],
+  "changes": "Servo whine: short sweep with a gear tick, four pitches.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "porter_tag",
+  "title": "porter_tag",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "porter_tag.ogg": "9f9ab3f05237cb7713c942f028c6ef54c6b51a0a92f5eb94b86a127749a2422f"
+  },
+  "files": [
+   "porter_tag.ogg"
+  ],
+  "changes": "Stapler-like tag gun: recorded tool knock and a plastic click, quick.",
+  "sources": [
+   "rpg80",
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "porter_strain_loop",
+  "title": "porter_strain_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "porter_strain_loop.ogg": "cba7d61d00baf9028ed558598c6a94f6ad3ebdb276cc9db6a537280c550a4053"
+  },
+  "files": [
+   "porter_strain_loop.ogg"
+  ],
+  "changes": "Motor under load: a pitched saw slowly modulated in pitch and grit, seamless over 3 s.",
+  "sources": [
+   "loops30"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "porter_die",
+  "title": "porter_die",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "porter_die.ogg": "0a78ddc25dff14e428fcce045cf00c68be429d14be3db79fd1c69d268432c95b"
+  },
+  "files": [
+   "porter_die.ogg"
+  ],
+  "changes": "Motor winds down over 6 s: recorded saw slowed by a falling rate curve, plus sparse clicks and a final clunk.",
+  "sources": [
+   "loops30"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "porter_boots",
+  "title": "porter_boots",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "porter_boots_1.ogg": "36029ac7cc8ebf84b1c26a7a0f37e166a51296b40229a65cb04b4835d5be1b96",
+   "porter_boots_2.ogg": "423d6cd49a5db827d914fe08aeb03168726b87ff587bb15f374e60e90cbc425f",
+   "porter_boots_3.ogg": "5f8ad04e8039116657e65644f691b6674ccd56c6cd0ccdf7cc902c8df7581e06"
+  },
+  "files": [
+   "porter_boots_1.ogg",
+   "porter_boots_2.ogg",
+   "porter_boots_3.ogg"
+  ],
+  "changes": "Leather boots knocking on a hard floor: a sub thud, a heel click and a recorded wood step.",
+  "sources": [
+   "steps"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "usher_roll_loop",
+  "title": "usher_roll_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "usher_roll_loop.ogg": "0c0de1d4c27b96280df4becae57fa6cdf67014ac823d2ee747cde729dd48cb68"
+  },
+  "files": [
+   "usher_roll_loop.ogg"
+  ],
+  "changes": "Wheeled attendant rolling on tile: tread noise with a tick at each caster, seamless over 4 s.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "usher_hood",
+  "title": "usher_hood",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "usher_hood_1.ogg": "f62353c87ea0fb778e01331df21564bb375152273bf282cce110650d72fbc009",
+   "usher_hood_2.ogg": "816e974148f6bdbdfcb4d76899c5ecf3344092fa285c4c1d11caea9750a6aa31",
+   "usher_hood_3.ogg": "882e0f9942ed4323152dc12239184869580b8ac37bfc2e921a133e523cef49e9"
+  },
+  "files": [
+   "usher_hood_1.ogg",
+   "usher_hood_2.ogg",
+   "usher_hood_3.ogg"
+  ],
+  "changes": "Optical hood swivels: a short servo sweep and a plastic detent click.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "usher_alert",
+  "title": "usher_alert",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "usher_alert.ogg": "cf9cbc979d163fab032abf7845adc48ac09a3f0a64d8626fc09e25749b90cff8"
+  },
+  "files": [
+   "usher_alert.ogg"
+  ],
+  "changes": "Usher alert: two short synthetic chirps with a soft attack.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "usher_grab",
+  "title": "usher_grab",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "usher_grab.ogg": "8e747da73059c0f8b7e7a07d55d48de1715beac7262f5eb626fa229285aaf528"
+  },
+  "files": [
+   "usher_grab.ogg"
+  ],
+  "changes": "Usher grabs: recorded metal slam and a sharp burst.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "usher_jam",
+  "title": "usher_jam",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "usher_jam.ogg": "4eddd1fc01c6958c8126f6ef49148635b1953f53b4f9db4dbe7007dc93516209"
+  },
+  "files": [
+   "usher_jam.ogg"
+  ],
+  "changes": "Wheel jammed: pitched recorded saw grinding into a clunk.",
+  "sources": [
+   "loops30"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "usher_die",
+  "title": "usher_die",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "usher_die.ogg": "7bcb7cc88725ffd0191ba35f41840dc3b14fe77ae5aecb1354d77b7a956c1b3d"
+  },
+  "files": [
+   "usher_die.ogg"
+  ],
+  "changes": "Usher powers down: a falling whine over 2.5 s with a final knock.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "orderly_crawl_loop",
+  "title": "orderly_crawl_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "orderly_crawl_loop.ogg": "470e191a0064f091bdaa33a9b2fc48300b33686557ed833a711a0c860998fe2a"
+  },
+  "files": [
+   "orderly_crawl_loop.ogg"
+  ],
+  "changes": "Ceiling crawler: scratchy band-limited noise pulsed at 12 Hz plus a soft rustle, seamless over 3 s.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "orderly_ear",
+  "title": "orderly_ear",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "orderly_ear_1.ogg": "d3ad9436d1000db9ec97815c0f6c712cca87d3f136ab38e7e6338e3b972c5288",
+   "orderly_ear_2.ogg": "da0a0a19a64405c6d9b39182422b009a2ff3cbf7d9f937ef0752f1954f1e49af",
+   "orderly_ear_3.ogg": "895c6c0c477e64c4cbf3ffed0dc7cb6a9fb56a3f20b6f240417148d37798f8e2"
+  },
+  "files": [
+   "orderly_ear_1.ogg",
+   "orderly_ear_2.ogg",
+   "orderly_ear_3.ogg"
+  ],
+  "changes": "Trumpet swivel: a rising horn-like sweep with a second harmonic and a servo tick.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "orderly_listen",
+  "title": "orderly_listen",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "orderly_listen.ogg": "99a23cd85b17132bc1bdb08962b0cce6b21baa2ab8f835741964fd79a9ee5acc"
+  },
+  "files": [
+   "orderly_listen.ogg"
+  ],
+  "changes": "Held inhale: a stretched recorded breath (creature pack) with a rising band of noise, 1.5 s.",
+  "sources": [
+   "creature80"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "orderly_tape",
+  "title": "orderly_tape",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "orderly_tape_1.ogg": "503c33c1530327233798aa26f1b5721b71287043741c8dc8e0f4ba2fed9b004f",
+   "orderly_tape_2.ogg": "5623e2126c4ff1d2b16a7d3b4227301f040c0db7ef9f80cde569c10a168724cf"
+  },
+  "files": [
+   "orderly_tape_1.ogg",
+   "orderly_tape_2.ogg"
+  ],
+  "changes": "Restraint tape pulled and torn: recorded paper with a high tear burst and a tape whine.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "orderly_drop",
+  "title": "orderly_drop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "orderly_drop.ogg": "fee67a5741b67571ea4ac00cf12fd86ae9eaa27893b302b4e22374a5d1bf1375"
+  },
+  "files": [
+   "orderly_drop.ogg"
+  ],
+  "changes": "Orderly drops to the floor: recorded metal fall and a thud.",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "orderly_die",
+  "title": "orderly_die",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "orderly_die.ogg": "ea5db27aba0f7181e7334249f4451c6414f5ae4f71f7bab50ddf9329af6d565e"
+  },
+  "files": [
+   "orderly_die.ogg"
+  ],
+  "changes": "Orderly stops: a falling whine over 2 s and a final clunk.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "matron_servo",
+  "title": "matron_servo",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "matron_servo_1.ogg": "fb267c36057520cb3edcf283632468089a1433ba53156e83790341bed105b819",
+   "matron_servo_2.ogg": "d277880f0fb8a1d2253e20b5993bac0301412f49865d86ffa6e8aab14cd0f30a",
+   "matron_servo_3.ogg": "b8b342d1e8c944328d64b01dc1e3d5a4829b78360b4f6a4de7f6045fc3b1d3ac",
+   "matron_servo_4.ogg": "47df7a0d128b36441f47f475c0560c6170b231a9ba603f21759ffe2785853b3b",
+   "matron_servo_5.ogg": "744ffac2ece5690dafd3d66e5db2f2d021a23a2c42d87527be4bbc705504fe1c"
+  },
+  "files": [
+   "matron_servo_1.ogg",
+   "matron_servo_2.ogg",
+   "matron_servo_3.ogg",
+   "matron_servo_4.ogg",
+   "matron_servo_5.ogg"
+  ],
+  "changes": "Matron servo: five short whines at different pitches with a gear tick.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "matron_hum_loop",
+  "title": "matron_hum_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "matron_hum_loop.ogg": "435db13eae09297d7c5afab17f08c22cefc69cac32d574f8c67c4b756781f444"
+  },
+  "files": [
+   "matron_hum_loop.ogg"
+  ],
+  "changes": "Matron gantry hum: 60 Hz with odd harmonics and soft air, seamless over 6 s.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "matron_clasp",
+  "title": "matron_clasp",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "matron_clasp.ogg": "ed76f996b79692f81ce58cceda7f895b4750c28d8b983ab76cb566577c63c1bf"
+  },
+  "files": [
+   "matron_clasp.ogg"
+  ],
+  "changes": "Surgical clasp closing: recorded metal slam, a lock and a spring.",
+  "sources": [
+   "metalwood",
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "matron_needle",
+  "title": "matron_needle",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "matron_needle_1.ogg": "1eec937be750ff62338beaf843d15f56cec66e3eb29150d97d301d9565a980e6",
+   "matron_needle_2.ogg": "add2d3800f484baf0d0fd2230f49d16bf69a69d6dff88d76165a058fb628765c"
+  },
+  "files": [
+   "matron_needle_1.ogg",
+   "matron_needle_2.ogg"
+  ],
+  "changes": "Needle advance: a high click with a short air swoosh and a tiny metal tick.",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "matron_feed_loop",
+  "title": "matron_feed_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "matron_feed_loop.ogg": "4528aa444b31844639cc66b4d3670f6876487095e0913b8a4fa37e914d6aab3b"
+  },
+  "files": [
+   "matron_feed_loop.ogg"
+  ],
+  "changes": "Feed pump: recorded pump loop (loops30) seamless over 2.3 s.",
+  "sources": [
+   "loops30"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "matron_feed_cut",
+  "title": "matron_feed_cut",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "matron_feed_cut.ogg": "0136bcd3259967fe4b0ceb7714ea290cef4d7cf9facbb2951209899ebca7ab89"
+  },
+  "files": [
+   "matron_feed_cut.ogg"
+  ],
+  "changes": "Feed cut: pump winds down and a switch clicks off.",
+  "sources": [
+   "loops30",
+   "ui_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "matron_screen",
+  "title": "matron_screen",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "matron_screen.ogg": "7e0bee0ff5f3261897ef7d21d329d59b6d5a924cfac0b60218ed912c7e5f996a"
+  },
+  "files": [
+   "matron_screen.ogg"
+  ],
+  "changes": "Surgical screen swings across: recorded metal open and a machine whirr.",
+  "sources": [
+   "metalwood",
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "matron_vent",
+  "title": "matron_vent",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "matron_vent.ogg": "7475db2b9e6450bf2c8f38f5501a980a2c0e78bd496fd5820e913aa7ec765c96"
+  },
+  "files": [
+   "matron_vent.ogg"
+  ],
+  "changes": "Air dumped from the rotunda: long filtered hiss with a rush then a low thump.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "matron_die",
+  "title": "matron_die",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "matron_die.ogg": "7091a6debdec6910591a5a17fe5cf8949a0b16ed2303f964ed155205c28b543d"
+  },
+  "files": [
+   "matron_die.ogg"
+  ],
+  "changes": "Matron powers down: the hum sweeps lower over 3 s and clicks off.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "captain_arm",
+  "title": "captain_arm",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "captain_arm_1.ogg": "bb08e71b1a84b3ecceadfbbab9ec5910f8e15fd589cfb99e6bbfbf98b9aed353",
+   "captain_arm_2.ogg": "e3874b13dc78bfa54ab1d4999671632995f5e666d9fb35b2ffe2ecac4b829062",
+   "captain_arm_3.ogg": "520a5c68b54a3eda0f6ca5e8d32418fcb4537ca4c1889c241281f9bd107aca70",
+   "captain_arm_4.ogg": "575b0ebde40d26c367c57aa2e3b42c9d261241179e24391fabbb121cc5b6e694"
+  },
+  "files": [
+   "captain_arm_1.ogg",
+   "captain_arm_2.ogg",
+   "captain_arm_3.ogg",
+   "captain_arm_4.ogg"
+  ],
+  "changes": "Articulated hydraulic arm: recorded heavy machine segment (loops30) with a pneumatic hiss and a sub, four segments.",
+  "sources": [
+   "loops30"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "captain_slam",
+  "title": "captain_slam",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "captain_slam_1.ogg": "0f868a3cc7a6e8835b021cc07bea554f399cc14316490b19db77ee8d5d34ac1b",
+   "captain_slam_2.ogg": "7ee2a16b572fc10bcd58e226784189082a0be469b884936ecce76144a86738a2",
+   "captain_slam_3.ogg": "ed57f7a96faf6fd14cabf9a634f8b79c084ff430e046e0930ac6911aa0adc66b"
+  },
+  "files": [
+   "captain_slam_1.ogg",
+   "captain_slam_2.ogg",
+   "captain_slam_3.ogg"
+  ],
+  "changes": "Captain's clamp slams home: sub thud, recorded metal fall and a pneumatic release.",
+  "sources": [
+   "metalwood",
+   "scifi_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "captain_lens_loop",
+  "title": "captain_lens_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "captain_lens_loop.ogg": "275e0e097a8dac0fc03351266fd9c8bfdd7d75e48a35c27c9d1bc377bc4d62fd"
+  },
+  "files": [
+   "captain_lens_loop.ogg"
+  ],
+  "changes": "Rotating signal lens: recorded motor loop (loops30) with a light tonal whine, seamless over 2.7 s.",
+  "sources": [
+   "loops30"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "captain_horn",
+  "title": "captain_horn",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "captain_horn.ogg": "9628952db265e8886d6ef5b0d9328eae2b277bcb20b5efb7e4b5aa74b89b36f7"
+  },
+  "files": [
+   "captain_horn.ogg"
+  ],
+  "changes": "Ship's horn: synthesised low brass-like horn (110 Hz with partials, breath noise, slow attack and release), the only near-musical sound.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "captain_pulse_warn",
+  "title": "captain_pulse_warn",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "captain_pulse_warn.ogg": "e934b6d1c0d634f65758533c9965e207b124269c95f1a1244c227b9fad21da17"
+  },
+  "files": [
+   "captain_pulse_warn.ogg"
+  ],
+  "changes": "Pulse warning: three soft electronic beeps at 1 kHz.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "captain_pulse",
+  "title": "captain_pulse",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "captain_pulse.ogg": "2988443cd0919c3d42ac33ca7d26d87086639904ed61c50224fc06baf934a0c6"
+  },
+  "files": [
+   "captain_pulse.ogg"
+  ],
+  "changes": "Pulse discharge: low thump, a shock noise burst and a click.",
+  "sources": [
+   "scifi_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "captain_shutter",
+  "title": "captain_shutter",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "captain_shutter.ogg": "aa23d41d6edb35ce70fe47dee8b9e3b7cf40c6e4fffae7fea0e6ede20df3bbdb"
+  },
+  "files": [
+   "captain_shutter.ogg"
+  ],
+  "changes": "Shutter opens: recorded metal open and a ratchet of its drive.",
+  "sources": [
+   "metalwood",
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "captain_drive_loop",
+  "title": "captain_drive_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "captain_drive_loop.ogg": "dd12ac6cf5fa2e600a83792d99ca1e95b52b306d90ab77e484c203b45ee47dc1"
+  },
+  "files": [
+   "captain_drive_loop.ogg"
+  ],
+  "changes": "Drive machinery: recorded heavy machine (loops30) low-passed with a 50 Hz drive hum, seamless over 4.5 s.",
+  "sources": [
+   "loops30"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "captain_drive_cut",
+  "title": "captain_drive_cut",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "captain_drive_cut.ogg": "c75101fc38b78275f150d7d68e741d87cabf63f67c4356f1cff20e545c58b880"
+  },
+  "files": [
+   "captain_drive_cut.ogg"
+  ],
+  "changes": "Drive cut: recorded machine slowed to nothing over 1.2 s, then a thunk.",
+  "sources": [
+   "loops30"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "captain_die",
+  "title": "captain_die",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "captain_die.ogg": "322ac3f6325b6df73fc6812659eb311129df2e11cf35ae388d0b03c8a4ee5716"
+  },
+  "files": [
+   "captain_die.ogg"
+  ],
+  "changes": "Captain powers down: a long winding-down of machine noise and a final heavy thud, 4 s.",
+  "sources": [
+   "loops30"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "air_leak_loop",
+  "title": "air_leak_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "air_leak_loop.ogg": "d88f0b26369188efee68a06513301f11571919292bb081c310f792650d4b1793"
+  },
+  "files": [
+   "air_leak_loop.ogg"
+  ],
+  "changes": "Air leak: filtered hiss with slow wobble and sparse crackle, seamless over 4 s.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "air_equalise",
+  "title": "air_equalise",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "air_equalise.ogg": "fa4a50a88117520ca6c6c6339f1d1d1b1a9003cef7123e8e4b23335ded8d8b64"
+  },
+  "files": [
+   "air_equalise.ogg"
+  ],
+  "changes": "Pressure equalises: hiss fading out over 3 s after a valve thump.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "valve_turn",
+  "title": "valve_turn",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "valve_turn.ogg": "c59b32ffd7ff0b9fe540548fab78caf5c54b0d9dc94be0aec280cfdd6a67102d"
+  },
+  "files": [
+   "valve_turn.ogg"
+  ],
+  "changes": "Valve turned: recorded spring and a wood squeak under a short ratchet.",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "vacuum_muffle_loop",
+  "title": "vacuum_muffle_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "vacuum_muffle_loop.ogg": "5c840daed9d671d687770230a89032281301314aeb00be6dd64188c90f683da1"
+  },
+  "files": [
+   "vacuum_muffle_loop.ogg"
+  ],
+  "changes": "Own breathing and body noise with the helmet muffled: two synthesised breaths and heartbeats, seamless over 5 s.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "breath_calm_loop",
+  "title": "breath_calm_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "breath_calm_loop.ogg": "b223422d26bfd0058bea47a17c45c3a81c384bde56d35ab9668ba65b9cf53be8"
+  },
+  "files": [
+   "breath_calm_loop.ogg"
+  ],
+  "changes": "Calm breathing: synthesised breath cycles of 4 s, seamless over 8 s.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "breath_low_air_loop",
+  "title": "breath_low_air_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "breath_low_air_loop.ogg": "dd15a56bda5bd602000429b56c350d59f7f7432f821c07116cd2d452f60f5adc"
+  },
+  "files": [
+   "breath_low_air_loop.ogg"
+  ],
+  "changes": "Low-air breathing: faster 2 s cycles with a wheeze, seamless over 6 s.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "heartbeat",
+  "title": "heartbeat",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "heartbeat.ogg": "104fe6afb633a2403ebaf46bc85bbcd76469f587d138b32a1386b18cec5e1098"
+  },
+  "files": [
+   "heartbeat.ogg"
+  ],
+  "changes": "Single heartbeat: lub and dub low thuds.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "hurt",
+  "title": "hurt",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "hurt_1.ogg": "643ffdef3ef0de0afb16a8fe2b338cce5dcbabc0bfac38e3c88b1bd3ba82463e",
+   "hurt_2.ogg": "04611d493f68d41862c989923e6fd79c52752e173c047e4d928b51938adadfbc",
+   "hurt_3.ogg": "ce7f6bf6cb73990404303148fa6586bac9063deb045f86eef3b43b35228b8099"
+  },
+  "files": [
+   "hurt_1.ogg",
+   "hurt_2.ogg",
+   "hurt_3.ogg"
+  ],
+  "changes": "Pain grunt: recorded creature hurt samples pitched up, band-limited into a human register (not speech).",
+  "sources": [
+   "creature80"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "choke",
+  "title": "choke",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "choke.ogg": "8351e3aaec9294d517d4d0b58e6d5c6f2d2680926c4b55cfdc11c38fab2e9d8c"
+  },
+  "files": [
+   "choke.ogg"
+  ],
+  "changes": "Choking: recorded cough, pitched up and cut short, then a gasp breath.",
+  "sources": [
+   "creature80"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "death",
+  "title": "death",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "death.ogg": "63eebbe99e0d65db07c283cd34514ffc798aaa3c612a5bf4737360c7f960e70b"
+  },
+  "files": [
+   "death.ogg"
+  ],
+  "changes": "Last breath: a long synthesised exhale over two slowing heartbeats then silence.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "amb_cabin",
+  "title": "amb_cabin",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "amb_cabin.ogg": "f878291cb88c1b6864aaeb52c96316e947d9171fce744ed922f6fe6aade30e6c"
+  },
+  "files": [
+   "amb_cabin.ogg"
+  ],
+  "changes": "night cabin: low fan hum, creaking wood, soft carpet room; synthesised room tone and hum, with recorded events where listed; seamless stereo bed",
+  "sources": [
+   "rpg_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "amb_gate",
+  "title": "amb_gate",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "amb_gate.ogg": "fbca73eab359c4637f8f68e77de15de8c74bf63ee334d06849936384af181b0c"
+  },
+  "files": [
+   "amb_gate.ogg"
+  ],
+  "changes": "gate hall: distant carousel rumble, far plate rings and fan hum; synthesised room tone and hum, with recorded events where listed; seamless stereo bed",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "amb_workshop",
+  "title": "amb_workshop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "amb_workshop.ogg": "73c677ade6b0e2fc2990fb4651b11828dd881be93ff7bb60b02b72e532e2e7e8"
+  },
+  "files": [
+   "amb_workshop.ogg"
+  ],
+  "changes": "baggage workshop: metal knocks and a machine running somewhere; synthesised room tone and hum, with recorded events where listed; seamless stereo bed",
+  "sources": [
+   "loops30",
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "amb_arrivals",
+  "title": "amb_arrivals",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "amb_arrivals.ogg": "eeb029254f19fdba1b7686d5cefab7718aec98f6f22e003d27dbfa28edc3d34b"
+  },
+  "files": [
+   "amb_arrivals.ogg"
+  ],
+  "changes": "arrivals hall: very large reverberant room, sparse distant flap ticks; synthesised room tone and hum, with recorded events where listed; seamless stereo bed",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "amb_garden",
+  "title": "amb_garden",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "amb_garden.ogg": "32351481f8d6fef25c339b9dab9608bdbc3676d8201e38139d0e63083c5a913c"
+  },
+  "files": [
+   "amb_garden.ogg"
+  ],
+  "changes": "winter garden: river from the park pack (30 s segment), light drip and leaf whisper; synthesised room tone and hum, with recorded events where listed; seamless stereo bed",
+  "sources": [
+   "park",
+   "rustle",
+   "water40"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "amb_salon",
+  "title": "amb_salon",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "amb_salon.ogg": "7321180457ff3f45b60ddba3b7b6c9d91d1a99e46fabc0e2489b1e43d591617b"
+  },
+  "files": [
+   "amb_salon.ogg"
+  ],
+  "changes": "empty dining salon: room tone and distant china clinks; synthesised room tone and hum, with recorded events where listed; seamless stereo bed",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "amb_gallery",
+  "title": "amb_gallery",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "amb_gallery.ogg": "58783de41ab5e3d18ad9e0cda8bd172a42975252891f12e6164c4d7832da77fc"
+  },
+  "files": [
+   "amb_gallery.ogg"
+  ],
+  "changes": "electrical gallery: airy high room tone and a single hum; synthesised room tone and hum, with recorded events where listed; seamless stereo bed",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "amb_infirmary",
+  "title": "amb_infirmary",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "amb_infirmary.ogg": "7e2d7d21e314589ec168221f5a13a9153e0fce82ddcc67d6b640ac2ed3e76592"
+  },
+  "files": [
+   "amb_infirmary.ogg"
+  ],
+  "changes": "infirmary: ventilator whine and sterile hiss; synthesised room tone and hum, with recorded events where listed; seamless stereo bed",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "amb_oxygen",
+  "title": "amb_oxygen",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "amb_oxygen.ogg": "4a1d3a21e26b4c389d6515170ec9b893ec96f925932cfa7b49c0177a1cf18d4b"
+  },
+  "files": [
+   "amb_oxygen.ogg"
+  ],
+  "changes": "oxygen plant: pump cycle and pressurised hiss; synthesised room tone and hum, with recorded events where listed; seamless stereo bed",
+  "sources": [
+   "loops30"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "amb_rotunda",
+  "title": "amb_rotunda",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "amb_rotunda.ogg": "49d31dfd8f6d67d6a36a459a44b723dbff01e4a202d560c8730d0458d824d287"
+  },
+  "files": [
+   "amb_rotunda.ogg"
+  ],
+  "changes": "surgical rotunda: huge echoing room with a distant door; synthesised room tone and hum, with recorded events where listed; seamless stereo bed",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "amb_cabins",
+  "title": "amb_cabins",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "amb_cabins.ogg": "128b5f06a9070db1fb88b38cdb924688009f15344ed3a66d0f28de8932815474"
+  },
+  "files": [
+   "amb_cabins.ogg"
+  ],
+  "changes": "passenger cabins: corridor ventilation and pipe knocks; synthesised room tone and hum, with recorded events where listed; seamless stereo bed",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "amb_lifeboat",
+  "title": "amb_lifeboat",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "amb_lifeboat.ogg": "81616fc24c907e76be3c7d5d40be844caf0057b42abed99870f41b14347ff0b5"
+  },
+  "files": [
+   "amb_lifeboat.ogg"
+  ],
+  "changes": "lifeboat gallery: water slapping and a creaking davit; synthesised room tone and hum, with recorded events where listed; seamless stereo bed",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "amb_customs",
+  "title": "amb_customs",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "amb_customs.ogg": "f2a27772fc66024dab2257809bf6753cd72318acd6aa55e61154e7c50e5ada4b"
+  },
+  "files": [
+   "amb_customs.ogg"
+  ],
+  "changes": "customs hall: fluorescent buzz and distant clanks in a big hall; synthesised room tone and hum, with recorded events where listed; seamless stereo bed",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "amb_exterior",
+  "title": "amb_exterior",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "amb_exterior.ogg": "1d0ea505e6e9dc285aa9e87b164d12fde50aff1837ae9ef50cbcdab3038a7926"
+  },
+  "files": [
+   "amb_exterior.ogg"
+  ],
+  "changes": "outside the hull: nearly silent, structure-borne creaks only; synthesised room tone and hum, with recorded events where listed; seamless stereo bed",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "amb_tender",
+  "title": "amb_tender",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "amb_tender.ogg": "751f2a48da36eb4d839b052470688057dc1c3a7b6b03507a0930cb0773229c34"
+  },
+  "files": [
+   "amb_tender.ogg"
+  ],
+  "changes": "rescue tender: engine drone, wind and water on the hull; synthesised room tone and hum, with recorded events where listed; seamless stereo bed",
+  "sources": [
+   "loops30",
+   "park"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "far_clank",
+  "title": "far_clank",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "far_clank_1.ogg": "5e4f1708b25e6d7244ca993f68de1663504e025dee5fad51e47884e573c82bb4",
+   "far_clank_2.ogg": "b7a52c080ceef731af484d16e83c70a5e074ff0588cd29ec147e29e4c60027ec",
+   "far_clank_3.ogg": "db8976c96711df49d8690d622058f0bcce5417ec6a61f483b271dd9372881475",
+   "far_clank_4.ogg": "d5f3b23f718eb4142667c85266c158a9e2c57a7929d5b9681b21401b87847754"
+  },
+  "files": [
+   "far_clank_1.ogg",
+   "far_clank_2.ogg",
+   "far_clank_3.ogg",
+   "far_clank_4.ogg"
+  ],
+  "changes": "Distant metal clank: recorded metal hit low-passed with a room tail.",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "far_door",
+  "title": "far_door",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "far_door_1.ogg": "f8423ebdaee87981991db22175c32e54a38689c8edb308cdc82e0065d885f1fe",
+   "far_door_2.ogg": "b38a1a1338dc85ba452183f95182eb9f71c68afeb4fabcd4e0b3919c5b5fec12",
+   "far_door_3.ogg": "2b0adbd6371ca0edbc11b1162703bfa602ad495a00999812a44350abd8ef56b5"
+  },
+  "files": [
+   "far_door_1.ogg",
+   "far_door_2.ogg",
+   "far_door_3.ogg"
+  ],
+  "changes": "Distant door: recorded door low-passed with a room tail.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "far_pipe",
+  "title": "far_pipe",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "far_pipe_1.ogg": "5411ef53bada5070c3fa1712adf1ab490a613b5b3d0eb86e8968d26c6a1092f7",
+   "far_pipe_2.ogg": "e5c003b2c5610ed0dfd86d8c68e2b35bbf9474d8864770884492e7b2bf04cb21",
+   "far_pipe_3.ogg": "fdc4544628d00667ddab18c7d4a6a3bf73e7958090583091ca91428c0a5c292a"
+  },
+  "files": [
+   "far_pipe_1.ogg",
+   "far_pipe_2.ogg",
+   "far_pipe_3.ogg"
+  ],
+  "changes": "Distant pipe ring: recorded metal sheet with a resonant tone and a room tail.",
+  "sources": [
+   "metalwood"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "hull_groan",
+  "title": "hull_groan",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "hull_groan_1.ogg": "1ff322645c206f50f2e3463dcfc917810dddbbe7673148c3e4886e3df4a88532",
+   "hull_groan_2.ogg": "0cc1072a20b1d289f96bae4e81a90ae1d14b6d1e8b42d5134c58cd1fd52506f2",
+   "hull_groan_3.ogg": "b06ee898324f4e799fabba7af2c6a28d7f0ea1b0b6bf3b4fc6b1ceb2ad2f96d1",
+   "hull_groan_4.ogg": "44ef1a3df816f1f210d63ada71d0b30f8d270ed52fbb844385cecbb0089879ff"
+  },
+  "files": [
+   "hull_groan_1.ogg",
+   "hull_groan_2.ogg",
+   "hull_groan_3.ogg",
+   "hull_groan_4.ogg"
+  ],
+  "changes": "Hull groan: a slowed recorded creak with a long low swell.",
+  "sources": [
+   "rpg_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "drip",
+  "title": "drip",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "drip_1.ogg": "12505d86919100f3994679bd6101b99561367cea75c3b89559f0e36b9847f80f",
+   "drip_2.ogg": "4c2c76cd738e75ac9044f0fa68360619b7c8bef77a781f3af2138936eb88728d",
+   "drip_3.ogg": "6bce83a4dddc5b8de88b8b503dd6dd317372ce25df21969018061dcf2d273593"
+  },
+  "files": [
+   "drip_1.ogg",
+   "drip_2.ogg",
+   "drip_3.ogg"
+  ],
+  "changes": "Water drip: falling-pitch synthetic drop with a small splash and a room tail.",
+  "sources": [
+   "water40"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "radio_open",
+  "title": "radio_open",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "radio_open.ogg": "d797152c5ec268c782ea519e321a9c613284f94f8f133e24d0e62ed930a4f884"
+  },
+  "files": [
+   "radio_open.ogg"
+  ],
+  "changes": "Radio on: recorded switch with a brief static hiss.",
+  "sources": [
+   "interface_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "radio_close",
+  "title": "radio_close",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "radio_close.ogg": "0b3091523663e102cf4a40b244b68a20b400f96e71e2af086c3921114d7d7731"
+  },
+  "files": [
+   "radio_close.ogg"
+  ],
+  "changes": "Radio off: recorded switch and a hiss tail.",
+  "sources": [
+   "interface_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "radio_static_loop",
+  "title": "radio_static_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "radio_static_loop.ogg": "44f3cefd80e89fbe8a92a39e40fa9e4147be1140f2e52acc82d7e41cdb74ec31"
+  },
+  "files": [
+   "radio_static_loop.ogg"
+  ],
+  "changes": "Radio static: band-limited hiss with dense crackle, seamless over 6 s.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "radio_bed_loop",
+  "title": "radio_bed_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "radio_bed_loop.ogg": "7690b5c6ff9b6b89bad1fec06148dd89e6844b51903347364700e6be6943c7c5"
+  },
+  "files": [
+   "radio_bed_loop.ogg"
+  ],
+  "changes": "Radio bed: a 60 Hz set hum under a low band-limited noise, seamless over 6 s.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "tape_start",
+  "title": "tape_start",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "tape_start.ogg": "d796ad81d891286becaf5a4aa577d17e8ba0b42ea956847f4b737beaf2dec29f"
+  },
+  "files": [
+   "tape_start.ogg"
+  ],
+  "changes": "Tape deck starts: reel spin-up, a clunk and a head hiss.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "tape_stop",
+  "title": "tape_stop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "tape_stop.ogg": "d3eb70347e4ad4ea8e38b34afce1dee8e706228fa3180d78dfbdf14420305f2d"
+  },
+  "files": [
+   "tape_stop.ogg"
+  ],
+  "changes": "Tape deck stops: spin decays with a clunk.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "tape_bed_loop",
+  "title": "tape_bed_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "tape_bed_loop.ogg": "b5049e08040cc2ff23cc0dfe9a7cf152d160021c8055299a3f8c355f0bfbfd34"
+  },
+  "files": [
+   "tape_bed_loop.ogg"
+  ],
+  "changes": "Tape bed: tape-head hiss with motor hum and slow wow, seamless over 8 s.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "fork_drop",
+  "title": "fork_drop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "fork_drop.ogg": "1db07ffe6644d3fb1d8b4821c0f432f4175a6a67cd028020f68022017bde8d5e"
+  },
+  "files": [
+   "fork_drop.ogg"
+  ],
+  "changes": "Fork falls on china: recorded dish clatter and a metal ring.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "cutlery",
+  "title": "cutlery",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "cutlery_1.ogg": "6cfd64c7aeb2db58b09a79937854eb32bf22b704e84fd79a18cd9764cd2d2d2d",
+   "cutlery_2.ogg": "681d542b2faae39d8088dc40969e52ba20c6752ff0035a64f740d972021b7cdc",
+   "cutlery_3.ogg": "c2c71f9d44144f5dd960f74ec2f620fceee71261460135811154f0e8522eae38",
+   "cutlery_4.ogg": "fa667190403c81c106f3f508a6798f098bd495ea698ad82c70933546327b1f4a"
+  },
+  "files": [
+   "cutlery_1.ogg",
+   "cutlery_2.ogg",
+   "cutlery_3.ogg",
+   "cutlery_4.ogg"
+  ],
+  "changes": "Cutlery set down: recorded dish clinks, four variants.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "plate",
+  "title": "plate",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "plate_1.ogg": "ffe242f53e9b53431ed0fe20cb60e807d716a02f8fb35be09d98d2f437c5b558",
+   "plate_2.ogg": "1a3a86780ceaddbbaf442e8ac1285850c1e62f472aeb1aa63643c91b08d822a2"
+  },
+  "files": [
+   "plate_1.ogg",
+   "plate_2.ogg"
+  ],
+  "changes": "Plate set down: recorded pottery tap, two variants.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "blanket",
+  "title": "blanket",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "blanket_1.ogg": "1eb2ba15108931453879301ec7aba1af5e80454dedd0bb0bfda3f5ba90ffa608",
+   "blanket_2.ogg": "e2c23a4b0a69aac931e6ee76cac16d4f9630adb366b39ecb1e38811e97b80221"
+  },
+  "files": [
+   "blanket_1.ogg",
+   "blanket_2.ogg"
+  ],
+  "changes": "Blanket moved: recorded heavy cloth (rpg_art) with a swish layer from the swishes pack.",
+  "sources": [
+   "rpg_art",
+   "swishes"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "pa_chime",
+  "title": "pa_chime",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "pa_chime.ogg": "d52dedcf6c613508bee3f9ce6d3c169adc06b4feb0d657cde2436d5763c49b66"
+  },
+  "files": [
+   "pa_chime.ogg"
+  ],
+  "changes": "Soft two-note liner chime: a recorded Kenney bong, then the same bong pitched down for the second note.",
+  "sources": [
+   "interface_kenney"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "bell_ring",
+  "title": "bell_ring",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "bell_ring.ogg": "dc097f44c355d1300132d421dd6c5b575e4b1cf5e2725d78335b7e6c894b79b4"
+  },
+  "files": [
+   "bell_ring.ogg"
+  ],
+  "changes": "Brass departure bell: recorded bell with a heavier bell struck in the same frame.",
+  "sources": [
+   "bell",
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "bell_rope",
+  "title": "bell_rope",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "bell_rope.ogg": "ed15dfc7f50101d5e23fbe5d9abb2cdfa785bfa98b02a0ee4e59e5c30d14b185"
+  },
+  "files": [
+   "bell_rope.ogg"
+  ],
+  "changes": "Bell pulled by hand: rope chain rattle and a soft thud.",
+  "sources": [
+   "rpg80"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "tender_dock",
+  "title": "tender_dock",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "tender_dock.ogg": "a6dc0b9f3f098d2b0534bfa730ec1ed1b834be231d7f668c304c72f6e742f8e2"
+  },
+  "files": [
+   "tender_dock.ogg"
+  ],
+  "changes": "Tender docks: recorded metal slam, a clamp drop and a hiss of equalising air.",
+  "sources": [
+   "sfx100"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "fan_loop",
+  "title": "fan_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "fan_loop.ogg": "d5161eb624b440a55a4626ae05d3bc74b35b42b32104dcde9ef7a19e62673167"
+  },
+  "files": [
+   "fan_loop.ogg"
+  ],
+  "changes": "Fan: filtered blade whoosh amplitude-modulated at 9 Hz over a 100 Hz motor hum, seamless over 6 s.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "pump_loop",
+  "title": "pump_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "pump_loop.ogg": "809873444932e337796744efb952621bb56416649347d30f3598f805ba6ab7f2"
+  },
+  "files": [
+   "pump_loop.ogg"
+  ],
+  "changes": "Pump: recorded pump loop (loops30) seamless over 2 s.",
+  "sources": [
+   "loops30"
+  ],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "transformer_loop",
+  "title": "transformer_loop",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "transformer_loop.ogg": "ad1b46ab599ff3cd48a608a7b9c272d8f8741fa3c68c5c83f0c8ee55d5842d6b"
+  },
+  "files": [
+   "transformer_loop.ogg"
+  ],
+  "changes": "Transformer: 100 Hz hum with odd harmonics and sparse crackle, seamless over 4 s.",
+  "sources": [],
+  "credit_required": false
+ },
+ {
+  "kind": "authored",
+  "id": "wheel_seam",
+  "title": "wheel_seam",
+  "creator": "HEADCOUNT project",
+  "url": "",
+  "license": "Made for HEADCOUNT from the CC0 recordings listed in `sources` (or from synthesis)",
+  "license_url": "",
+  "downloaded": null,
+  "sha256": {
+   "wheel_seam.ogg": "dfde61eca6a5956875e63bf2f54f0f4faa108ac52059260e335bc0bd5a19ef13"
+  },
+  "files": [
+   "wheel_seam.ogg"
+  ],
+  "changes": "A single luggage wheel catching on a seam: a plastic click, rubber thud and a ring, quieter than carousel_seam.",
+  "sources": [],
+  "credit_required": false
+ }
+]
